@@ -10,6 +10,7 @@ aliases: [anoboy id]
 language: [id-sub]
 type: unofficial
 nsfw: false
+badges: [fansub]
 tags: [hard-sub, fansub]
 ---
 
