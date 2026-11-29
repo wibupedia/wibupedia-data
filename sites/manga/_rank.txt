@@ -1,4 +1,5 @@
 komikcast
 mangadex
 mangaplus
+nhentai
 komiku
