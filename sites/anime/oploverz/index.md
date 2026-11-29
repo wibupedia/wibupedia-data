@@ -1,20 +1,23 @@
 ---
 name: Oploverz
-url: https://oploverz.org/
-urlLabel: oploverz.org
+url: https://oploverz.mov/
+urlLabel: oploverz.mov
+mirrors:
+  - label: oploverz.diy
+    url: https://oploverz.diy/
 status: active
 aliases: [oploverz id, op loverz]
 language: [id-sub]
 type: fansub
 nsfw: false
 badges: [fansub]
-tags: [sub-indo, hard-sub, 1080p, fast-release]
+tags: [hard-sub, modern, fast-release]
 ---
 
 ## Pros
-- Fansub kawakan dengan kualitas terjemahan dan typesetting rapi untuk anime shounen populer
-- Menyediakan pilihan streaming dan unduhan resolusi hingga 1080p
+- Update cukup cepat
 
 ## Cons
-- Katalog rilis musiman lebih selektif dibanding situs agregator
-- Domain utama sempat beberapa kali berpindah akibat pemblokiran
+- Library sedikit. kebanyakan anime populer
+- Stream servenrya sedikit
+- Judul lama streamnya banyak yang mati
