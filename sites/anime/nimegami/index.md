@@ -7,13 +7,13 @@ aliases: [nimegami id]
 language: [id-sub]
 type: unofficial
 nsfw: false
-tags: [sub-indo, batch, 1080p, hard-sub]
+tags: [hard-sub, no-ads, modern]
 ---
 
 ## Pros
-- Koleksi download batch anime Sub Indo lengkap dengan pilihan resolusi hingga 1080p
-- Tampilan katalog rapi dengan kategori Live Action dan Movie
+- Koleksi lumayan banyak
+- Filter lengkap
 
 ## Cons
-- Link unduhan menggunakan safelink sehingga butuh beberapa klik tambahan
-- Streaming langsung kurang stabil dibanding mengunduh filenya
+- Link anime lama banyak yang mati
+- Streaming langsung kadang ga stabil
