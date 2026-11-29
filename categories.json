@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "badges": {
+    "new": { "label": "NEW", "tone": "positive" },
+    "legal": { "label": "LEGAL", "tone": "positive" },
+    "hentai": { "label": "HENTAI", "tone": "danger" },
+    "18+": { "label": "18+", "tone": "danger" },
+    "anime": { "label": "ANIME" },
+    "manga": { "label": "MANGA" },
+    "manhwa": { "label": "MANHWA" },
+    "donghua": { "label": "DONGHUA" },
+    "ln": { "label": "LN" },
+    "vn": { "label": "VN" },
+    "fansub": { "label": "FANSUB" },
+    "app": { "label": "APP" }
+  },
+  "categories": [
+    {
+      "id": "anime",
+      "name": "Anime",
+      "shortName": "Anime",
+      "icon": "mdi:play-circle-outline",
+      "description": "Situs streaming & download anime Sub Indo terbaik pilihan komunitas Indonesia.",
+      "kind": "directory",
+      "homepageTier": "primary",
+      "initialLimit": 9,
+      "nsfw": false,
+      "filterTags": [
+        "legal",
+        "self-host",
+        "soft-sub",
+        "hard-sub",
+        "no-ads",
+        "modern"
+      ]
+    },
+    {
+      "id": "manga",
+      "name": "Manga",
+      "shortName": "Manga",
+      "icon": "mdi:bookshelf",
+      "description": "Situs baca manga Bahasa Indonesia tercepat dan terlengkap.",
+      "kind": "directory",
+      "homepageTier": "primary",
+      "initialLimit": 9,
+      "nsfw": false,
+      "filterTags": [
+        "legal",
+        "fast-update",
+        "scans",
+        "no-ads",
+        "modern",
+        "multi-lang",
+        "official-rips"
+      ]
+    },
+    {
+      "id": "manhwa",
+      "name": "Manhwa",
+      "shortName": "Manhwa",
+      "icon": "mdi:bookshelf",
+      "description": "Situs baca manhwa & webtoon Bahasa Indonesia dengan update harian.",
+      "kind": "directory",
+      "homepageTier": "primary",
+      "initialLimit": 9,
+      "nsfw": false,
+      "filterTags": [
+        "legal",
+        "fast-update",
+        "scans",
+        "no-ads",
+        "modern",
+        "multi-lang",
+        "official-rips"
+      ]
+    },
+    {
+      "id": "donghua",
+      "name": "Donghua",
+      "shortName": "Donghua",
+      "icon": "mdi:play-circle-outline",
+      "description": "Situs nonton donghua (animasi Tiongkok) Sub Indo resolusi tinggi.",
+      "kind": "directory",
+      "homepageTier": "secondary",
+      "initialLimit": 5,
+      "nsfw": false,
+      "filterTags": [
+        "legal",
+        "self-host",
+        "soft-sub",
+        "hard-sub",
+        "no-ads"
+      ]
+    },
+    {
+      "id": "novel",
+      "name": "Light Novel",
+      "shortName": "Novel",
+      "icon": "mdi:notebook-outline",
+      "description": "Situs baca & download Light Novel dan Web Novel Bahasa Indonesia.",
+      "kind": "directory",
+      "homepageTier": "secondary",
+      "initialLimit": 5,
+      "nsfw": false,
+      "filterTags": [
+        "fast-update",
+        { "id": "no-mtl", "label": "No MTL" },
+        { "id": "epub-pdf", "label": "EPUB/PDF" },
+        "legal",
+        "no-ads"
+      ]
+    },
+    {
+      "id": "apps",
+      "name": "Apps",
+      "shortName": "Apps",
+      "icon": "mdi:apps",
+      "description": "Aplikasi open-source dan reader terbaik untuk nonton anime dan baca manga.",
+      "kind": "directory",
+      "homepageTier": "secondary",
+      "initialLimit": 5,
+      "nsfw": false,
+      "filterTags": [
+        "android",
+        { "id": "ios", "label": "iOS" },
+        "windows",
+        { "id": "macos", "label": "macOS" },
+        "linux",
+        "anime",
+        "manga",
+        "light-novel",
+        "open-source"
+      ]
+    },
+    {
+      "id": "database",
+      "name": "Database",
+      "shortName": "Database",
+      "icon": "mdi:database-outline",
+      "description": "Database & tracker untuk katalog anime, manga, light novel, dan visual novel.",
+      "kind": "directory",
+      "homepageTier": "secondary",
+      "initialLimit": 5,
+      "nsfw": false,
+      "filterTags": []
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "shortName": "Community",
+      "icon": "mdi:forum-outline",
+      "description": "Komunitas, forum, dan server diskusi ACG berbahasa Indonesia.",
+      "kind": "directory",
+      "homepageTier": "secondary",
+      "initialLimit": 5,
+      "nsfw": false,
+      "filterTags": []
+    },
+    {
+      "id": "dead",
+      "name": "Graveyard",
+      "shortName": "Dead",
+      "icon": "mdi:grave-stone",
+      "description": "Arsip situs anime, manga, dan fansub Indonesia yang sudah tutup atau pindah domain.",
+      "kind": "graveyard",
+      "homepageTier": "tab",
+      "initialLimit": 0,
+      "nsfw": false,
+      "filterTags": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "date": "2026-11-29",
+    "changes": [
+      {
+        "action": "add",
+        "category": "anime",
+        "slug": "wibuku",
+        "rank": 5,
+        "domain": "wibuku.id"
+      },
+      {
+        "action": "domain",
+        "category": "anime",
+        "slug": "samehadaku",
+        "prevDomain": "samehadaku.tv",
+        "newDomain": "samehadaku.now",
+        "mirrors": "+2"
+      },
+      {
+        "action": "dead",
+        "category": "manhwa",
+        "slug": "komiktap-old",
+        "domain": "komiktap.in"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "changes": [
+      {
+        "action": "rank",
+        "category": "manga",
+        "slug": "komikcast",
+        "prevRank": 3,
+        "newRank": 1
+      },
+      {
+        "action": "update",
+        "category": "anime",
+        "slug": "otakudesu",
+        "pros": "+1/-0",
+        "cons": "+1/-0"
+      }
+    ]
+  }
+]

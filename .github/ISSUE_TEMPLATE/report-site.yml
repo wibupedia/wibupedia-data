@@ -1,0 +1,37 @@
+name: Report Site / Broken Link
+description: Report a dead domain, new mirror, wrong info, or phishing clone on WibuPedia.
+title: "[Report] "
+labels: ["site-report"]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Site Name or Slug
+      placeholder: e.g. samehadaku
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - Domain Dead / Blocked
+        - New Mirror / Domain Changed
+        - Wrong Info / Outdated Review
+        - Malware / Phishing Clone Warning
+        - Suggest New Site
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Affected or New URL (optional)
+      placeholder: https://...
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain what happened (ISP block, redirect ads, new working mirror, etc.).
+      placeholder: Provide any helpful context here...
+    validations:
+      required: true
