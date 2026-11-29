@@ -14,7 +14,7 @@ wibupedia-data/
         ├── _rank.txt     # Active site ranking (1 slug per line; line 1 = rank #1)
         └── <slug>/       # 1 self-contained folder per site
             ├── index.md      # YAML frontmatter + ## Pros / ## Cons / ## Notes (status: dead|moved auto-archives to /graveyard/)
-            ├── icon.png      # Optional 24x24 / 32x32 PNG icon (<= 1 KB; auto-detected)
+            ├── icon.png      # Optional 24x24 / 32x32 / 64x64 PNG icon (<= 10 KB; auto-detected)
             └── preview.webp  # Optional 16:9 WebP site preview (<= 250 KB; auto-detected)
 ```
 

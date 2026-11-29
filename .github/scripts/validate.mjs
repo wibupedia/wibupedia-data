@@ -252,8 +252,8 @@ if (catDoc?.categories) {
 
       // Auto-detected assets inside site bundle
       const iconPath = path.join(bundleDir, 'icon.png');
-      if (fs.existsSync(iconPath) && fs.statSync(iconPath).size > 1024) {
-        fail(`sites/${cat.id}/${slug}/icon.png exceeds 1 KB budget`);
+      if (fs.existsSync(iconPath) && fs.statSync(iconPath).size > 10 * 1024) {
+        fail(`sites/${cat.id}/${slug}/icon.png exceeds 10 KB budget`);
       }
 
       const previewPath = path.join(bundleDir, 'preview.webp');

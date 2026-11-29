@@ -13,7 +13,7 @@ Thank you for helping keep WibuPedia accurate and up-to-date for Indonesian ACG 
 
 1. Create a folder `sites/<category>/<slug>/` containing:
    - `index.md` (YAML frontmatter + `## Pros` / `## Cons` / `## Notes`)
-   - `icon.png` (`24x24` or `32x32` PNG, **<= 1 KB** — auto-detected, no need to declare in frontmatter)
+   - `icon.png` (`24x24` / `32x32` / `64x64` PNG, **<= 10 KB** — auto-detected, no need to declare in frontmatter)
    - `preview.webp` *(optional 16:9 WebP preview, <= 250 KB — auto-detected)*
    ```markdown
    ---
