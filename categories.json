@@ -23,7 +23,7 @@
       "description": "Situs streaming & download anime Sub Indo terbaik pilihan komunitas Indonesia.",
       "kind": "directory",
       "homepageTier": "primary",
-      "initialLimit": 9,
+      "initialLimit": 13,
       "nsfw": false,
       "filterTags": [
         "legal",
@@ -42,7 +42,7 @@
       "description": "Situs baca manga Bahasa Indonesia tercepat dan terlengkap.",
       "kind": "directory",
       "homepageTier": "primary",
-      "initialLimit": 9,
+      "initialLimit": 13,
       "nsfw": false,
       "filterTags": [
         "legal",
@@ -62,7 +62,7 @@
       "description": "Situs baca manhwa & webtoon Bahasa Indonesia dengan update harian.",
       "kind": "directory",
       "homepageTier": "primary",
-      "initialLimit": 9,
+      "initialLimit": 13,
       "nsfw": false,
       "filterTags": [
         "legal",
