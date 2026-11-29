@@ -32,7 +32,7 @@ Every directory section, its display order, homepage placement, and category fil
 
 | Category ID | Name | Homepage Tier | Initial Limit | Category Filter Tags |
 | :--- | :--- | :--- | :---: | :--- |
-| `anime` | Anime | `primary` | 13 | `legal`, `self-host`, `soft-sub`, `hard-sub`, `no-ads`, `modern`, `fansub` |
+| `anime` | Anime | `primary` | 13 | `legal`, `self-host`, `soft-sub`, `hard-sub`, `no-ads`, `modern`, `fansub`. `download-only` |
 | `manga` | Manga | `primary` | 13 | `legal`, `fast-update`, `scans`, `no-ads`, `modern`, `multi-lang`, `official-rips` |
 | `manhwa` | Manhwa | `primary` | 13 | `legal`, `fast-update`, `scans`, `no-ads`, `modern`, `multi-lang`, `official-rips` |
 | `donghua` | Donghua | `secondary` | 5 | `legal`, `self-host`, `soft-sub`, `hard-sub`, `no-ads` |
