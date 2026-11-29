@@ -8,13 +8,13 @@ language: [id-sub, id-dub, multi]
 type: legal
 nsfw: false
 badges: [legal]
-tags: [legal, self-host, soft-sub, modern, 1080p]
+tags: [legal, self-host, soft-sub, modern]
 ---
 
 ## Pros
-- Platform resmi legal dengan katalog anime musiman Sub Indo sangat lengkap
-- Aplikasi mobile dan web stabil dengan dukungan soft-sub dan kualitas HD
+- Koleksi lumayan lengkap
+- Dukungan upload user jika animenya tidak ada
 
 ## Cons
-- Episode terbaru dan resolusi 1080p umumnya memerlukan langganan Premium
-- Beberapa judul mengalami sensor ringan dibanding versi Blu-ray
+- Episode terbaru/resolusi 1080p perlu Premium
+- Beberapa episode vulgar di cut/sensor
