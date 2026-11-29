@@ -8,7 +8,7 @@ language: [id-sub]
 type: unofficial
 nsfw: false
 badges: [fansub]
-tags: [sub-indo, hard-sub, fansub, download-only]
+tags: [hard-sub, fansub, download-only]
 ---
 
 ## Pros
