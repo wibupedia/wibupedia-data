@@ -7,13 +7,15 @@ aliases: [doronime id]
 language: [id-sub]
 type: unofficial
 nsfw: false
-tags: [sub-indo, batch, modern, 1080p]
+badges: [fansub]
+tags: [sub-indo, hard-sub, fansub, download-only]
 ---
 
 ## Pros
-- Tampilan modern dan bersih dengan fokus arsip batch serta rilis ongoing terkurasi
-- Navigasi jadwal rilis dan pencarian judul sangat cepat
+- Update lumayan  cepat
+- Subtitle editing bagus
+- Lumayan banyak judul niche
 
 ## Cons
-- Beberapa link unduhan memakai pemendek tautan eksternal
-- Katalog tidak seluas situs agregator massal
+- Harus Download, gada stream langsung
+- Link Download sulit
