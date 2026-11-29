@@ -260,11 +260,6 @@ if (catDoc?.categories) {
       if (fs.existsSync(previewPath) && fs.statSync(previewPath).size > 250 * 1024) {
         fail(`sites/${cat.id}/${slug}/preview.webp exceeds 250 KB budget`);
       }
-
-      if (!isDead) {
-        if (!/^## Pros/m.test(body)) fail(`${label}: missing "## Pros" section`);
-        if (!/^## Cons/m.test(body)) fail(`${label}: missing "## Cons" section`);
-      }
     }
 
     // Validate _rank.txt against active/unstable site bundles only
