@@ -5,7 +5,7 @@ urlLabel: mihon.app
 status: active
 aliases: [tachiyomi]
 language: [multi]
-type: tool
+type: official
 nsfw: false
 badges: [manga, app]
 tags: [android, manga, open-source, no-ads]

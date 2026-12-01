@@ -5,7 +5,7 @@ urlLabel: bilibili.tv
 status: active
 aliases: [bilibili, bilibili tv]
 language: [id-sub, id-dub, multi]
-type: legal
+type: official
 nsfw: false
 badges: [legal]
 tags: [legal, self-host, soft-sub, modern]

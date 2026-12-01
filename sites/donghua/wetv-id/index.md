@@ -5,7 +5,7 @@ urlLabel: wetv.vip/id
 status: active
 aliases: [wetv, tencent video]
 language: [id-sub, multi]
-type: legal
+type: official
 nsfw: false
 badges: [legal]
 tags: [legal, self-host, soft-sub, 1080p]

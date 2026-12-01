@@ -8,7 +8,7 @@ mirrors:
 status: active
 aliases: [oploverz id, op loverz]
 language: [id-sub]
-type: fansub
+type: unofficial
 nsfw: false
 badges: [fansub]
 tags: [hard-sub, modern, fast-release]

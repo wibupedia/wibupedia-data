@@ -8,7 +8,7 @@ mirrors:
 status: dead
 aliases: [aw subs, anime world subs]
 language: [id-sub]
-type: fansub
+type: unofficial
 nsfw: false
 badges: [fansub]
 tags: [hard-sub, fansub]

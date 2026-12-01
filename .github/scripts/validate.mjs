@@ -9,7 +9,7 @@ const ALLOWED_KINDS = new Set(['directory', 'graveyard']);
 const ALLOWED_TIERS = new Set(['primary', 'secondary', 'tab']);
 const ALLOWED_STATUS = new Set(['active', 'unstable', 'moved', 'dead']);
 const DEAD_STATUSES = new Set(['dead', 'moved']);
-const ALLOWED_TYPES = new Set(['legal', 'unofficial', 'fansub', 'community', 'tool']);
+const ALLOWED_TYPES = new Set(['official', 'unofficial']);
 const ALLOWED_LANGS = new Set(['id-sub', 'id-dub', 'id-tl', 'en', 'multi']);
 const ALLOWED_BADGE_TONES = new Set(['neutral', 'positive', 'danger']);
 const KEBAB_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -197,7 +197,9 @@ if (catDoc?.categories) {
       if (!data.name) fail(`${label}: missing name`);
       if (!data.url || !URL_RE.test(data.url)) fail(`${label}: invalid url "${data.url}"`);
       if (!ALLOWED_STATUS.has(data.status)) fail(`${label}: invalid status "${data.status}"`);
-      if (!ALLOWED_TYPES.has(data.type)) fail(`${label}: invalid type "${data.type}"`);
+      if (data.type !== undefined && data.type !== null && data.type !== '' && !ALLOWED_TYPES.has(data.type)) {
+        fail(`${label}: invalid type "${data.type}"`);
+      }
       if (typeof data.nsfw !== 'boolean') fail(`${label}: nsfw must be boolean`);
 
       const isDead = DEAD_STATUSES.has(data.status);

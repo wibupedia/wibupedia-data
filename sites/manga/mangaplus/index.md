@@ -5,7 +5,7 @@ urlLabel: mangaplus.shueisha.co.jp
 status: active
 aliases: [shueisha, mangaplus]
 language: [id-tl, en, multi]
-type: legal
+type: official
 nsfw: false
 badges: [legal]
 tags: [legal, fast-update, no-ads, modern, multi-lang, official-rips]

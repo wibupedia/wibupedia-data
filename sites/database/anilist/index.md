@@ -5,7 +5,6 @@ urlLabel: anilist.co
 status: active
 aliases: [al, anilist co]
 language: [en]
-type: community
 nsfw: false
 badges: [anime, manga]
 tags: [database, tracker, modern, no-ads]

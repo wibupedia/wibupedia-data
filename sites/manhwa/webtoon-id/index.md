@@ -5,7 +5,7 @@ urlLabel: webtoons.com/id
 status: active
 aliases: [webtoon, line webtoon]
 language: [id-tl]
-type: legal
+type: official
 nsfw: false
 badges: [legal]
 tags: [legal, no-ads, modern, official-rips]

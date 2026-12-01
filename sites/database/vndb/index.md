@@ -5,7 +5,6 @@ urlLabel: vndb.org
 status: active
 aliases: [visual novel database]
 language: [en, multi]
-type: community
 nsfw: false
 badges: [vn]
 tags: [database, visual-novel, no-ads]

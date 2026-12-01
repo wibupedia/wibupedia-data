@@ -84,7 +84,7 @@ mirrors:
 status: active
 aliases: [sameha, samehadaku tv]
 language: [id-sub]
-type: fansub
+type: unofficial
 nsfw: false
 badges: [fansub]
 tags: [sub-indo, hard-sub, 1080p, batch, fast-release]
