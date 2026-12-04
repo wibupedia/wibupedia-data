@@ -10,6 +10,7 @@ const ALLOWED_TIERS = new Set(['primary', 'secondary', 'tab']);
 const ALLOWED_STATUS = new Set(['active', 'unstable', 'moved', 'dead']);
 const DEAD_STATUSES = new Set(['dead', 'moved']);
 const ALLOWED_TYPES = new Set(['official', 'unofficial']);
+const ALLOWED_SOCIALS = new Set(['discord', 'telegram', 'x', 'instagram', 'facebook', 'youtube', 'tiktok', 'whatsapp']);
 const ALLOWED_LANGS = new Set(['id-sub', 'id-dub', 'id-tl', 'en', 'multi']);
 const ALLOWED_BADGE_TONES = new Set(['neutral', 'positive', 'danger']);
 const KEBAB_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -69,10 +70,19 @@ function parseFrontmatter(content, fileLabel) {
       continue;
     }
 
-    const subKv = raw.match(/^\s{4,}([a-zA-Z0-9_]+):\s*(.*)$/);
-    if (subKv && currentListObj) {
-      currentListObj[subKv[1]] = stripQuotes(subKv[2]);
-      continue;
+    const subKv = raw.match(/^\s{2,}([a-zA-Z0-9_]+):\s*(.*)$/);
+    if (subKv) {
+      if (currentListObj) {
+        currentListObj[subKv[1]] = stripQuotes(subKv[2]);
+        continue;
+      }
+      if (currentKey) {
+        if (Array.isArray(data[currentKey]) && data[currentKey].length === 0) data[currentKey] = {};
+        if (data[currentKey] && typeof data[currentKey] === 'object' && !Array.isArray(data[currentKey])) {
+          data[currentKey][subKv[1]] = stripQuotes(subKv[2]);
+          continue;
+        }
+      }
     }
 
     const kv = raw.match(/^([a-zA-Z0-9_]+):\s*(.*)$/);
@@ -248,6 +258,17 @@ if (catDoc?.categories) {
         }
       }
 
+      if (data.socials) {
+        if (typeof data.socials !== 'object' || Array.isArray(data.socials)) {
+          fail(`${label}: socials must be a key-value map`);
+        } else {
+          for (const [k, u] of Object.entries(data.socials)) {
+            if (!ALLOWED_SOCIALS.has(k)) fail(`${label}: unknown social platform "${k}"`);
+            if (!u || !URL_RE.test(u)) fail(`${label}: invalid social url for "${k}"`);
+          }
+        }
+      }
+
       if (data.successorSlug) {
         successorRefs.push({ label, slug: data.successorSlug });
       }
@@ -258,9 +279,27 @@ if (catDoc?.categories) {
         fail(`sites/${cat.id}/${slug}/icon.png exceeds 10 KB budget`);
       }
 
-      const previewPath = path.join(bundleDir, 'preview.webp');
-      if (fs.existsSync(previewPath) && fs.statSync(previewPath).size > 250 * 1024) {
-        fail(`sites/${cat.id}/${slug}/preview.webp exceeds 250 KB budget`);
+      const allowedPreviews = new Set([
+        'preview.webp',
+        'preview1.webp',
+        'preview2.webp',
+        'preview3.webp',
+        'preview4.webp',
+        'preview5.webp',
+      ]);
+      const previewFiles = fs.readdirSync(bundleDir).filter((f) => /^preview.*\.webp$/i.test(f));
+      for (const pf of previewFiles) {
+        if (!allowedPreviews.has(pf)) {
+          fail(`sites/${cat.id}/${slug}/${pf}: invalid preview filename (allowed: preview.webp, preview1..5.webp; max 5)`);
+        } else if (fs.statSync(path.join(bundleDir, pf)).size > 250 * 1024) {
+          fail(`sites/${cat.id}/${slug}/${pf} exceeds 250 KB budget`);
+        }
+      }
+      if (previewFiles.includes('preview.webp') && previewFiles.includes('preview1.webp')) {
+        fail(`sites/${cat.id}/${slug}: use either preview.webp or preview1.webp, not both`);
+      }
+      if (previewFiles.length > 5) {
+        fail(`sites/${cat.id}/${slug}: maximum 5 preview images allowed`);
       }
     }
 

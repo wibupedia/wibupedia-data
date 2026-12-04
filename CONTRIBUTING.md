@@ -25,7 +25,7 @@ Each site lives in its own folder under `sites/<category>/<slug>/`:
 | :--- | :---: | :--- |
 | `index.md` | Yes | YAML frontmatter + Markdown sections (`## Pros`, `## Cons`, `## Notes`, optional `## Alert`). |
 | `icon.png` | No | Square PNG (`24x24` / `32x32` / `64x64`), **<= 10 KB**. Auto-detected (do not declare in frontmatter). Falls back to default icon if omitted. |
-| `preview.webp` | No | 16:9 WebP preview screenshot, **<= 250 KB**. Auto-detected (do not declare in frontmatter). Displayed on `/s/<slug>/` only. |
+| `preview.webp` / `preview1..5.webp` | No | Up to **5** 16:9 WebP preview screenshots, **<= 250 KB** each. Auto-detected (do not declare in frontmatter). Displayed on `/s/<slug>/` only. |
 
 ### Frontmatter Field Reference (`index.md`)
 
@@ -36,6 +36,7 @@ Each site lives in its own folder under `sites/<category>/<slug>/`:
 | `url` | `string` | Yes | Primary canonical URL starting with `https://` or `http://`. |
 | `urlLabel` | `string` | No | Custom button label for primary URL (e.g. `samehadaku.now`). Defaults to hostname if omitted. |
 | `mirrors` | `(string \| { label, url })[]` | No | Backup/alternative domains. Use `{ label, url }` for clean button labels (e.g. `.care`, `Backup`, `No DNS`); plain URL strings auto-fallback to hostname. |
+| `socials` | `Record<string, string>` | No | Optional map of official social media URLs (`https://...`). Supported keys: `discord`, `telegram`, `x`, `instagram`, `facebook`, `youtube`, `tiktok`, `whatsapp`. |
 | `status` | `string` | Yes | `active`, `unstable`, `moved`, or `dead`. |
 | `aliases` | `string[]` | No | Alternate names/spellings indexed for instant search (e.g. `[sameha, samehadaku tv]`). |
 | `language` | `string[]` | Yes | Non-empty array of: `id-sub`, `id-dub`, `id-tl`, `en`, `multi`. |
@@ -103,7 +104,7 @@ tags: [sub-indo, hard-sub, 1080p, batch, fast-release]
 Sangat disarankan menggunakan uBlock Origin atau DNS (1.1.1.1 / AdGuard DNS) agar bebas iklan redirect dan tidak terkena blokir ISP Indonesia.
 ```
 
-2. *(Optional)* Add `icon.png` (`<= 10 KB`) and/or `preview.webp` (`<= 250 KB`, 16:9) inside the same folder `sites/<category>/<slug>/`.
+2. *(Optional)* Add `icon.png` (`<= 10 KB`) and/or `preview.webp` / `preview1..5.webp` (up to 5 files, `<= 250 KB` each, 16:9) inside the same folder `sites/<category>/<slug>/`.
 3. Insert `<slug>` on the appropriate line in `sites/<category>/_rank.txt` (1 slug per line; line 1 = rank `#1`).
 4. Run `node .github/scripts/validate.mjs` and open a Pull Request.
 

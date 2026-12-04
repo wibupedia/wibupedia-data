@@ -17,7 +17,7 @@ wibupedia-data/
 │       └── <slug>/           # 1 self-contained bundle folder per site
 │           ├── index.md      # YAML frontmatter + ## Pros / ## Cons / ## Notes (optional ## Alert)
 │           ├── icon.png      # Optional 24x24 / 32x32 / 64x64 PNG icon (<= 10 KB; auto-detected)
-│           └── preview.webp  # Optional 16:9 WebP site preview (<= 250 KB; auto-detected)
+│           └── preview.webp  # Optional 16:9 WebP site previews (preview.webp / preview1..5.webp, max 5, <= 250 KB each)
 └── .github/
     ├── ISSUE_TEMPLATE/       # Report Site / Broken Link issue form
     ├── scripts/validate.mjs  # Zero-dependency Node.js validator
@@ -61,9 +61,9 @@ Badges are compact uppercase micro-pills rendered next to site names on homepage
 
 Each site is a self-contained folder under its category:
 
-- **`index.md`**: Structured YAML frontmatter (primary URL, custom `urlLabel`, `mirrors`, `status`, `aliases`, `language`, `type`, `nsfw`, `badges`, `tags`, optional `closedYear`, `successorSlug`, `summary`, `alert`, `lastChecked`) plus Indonesian review sections (`## Pros`, `## Cons`, `## Notes`, optional `## Alert`).
+- **`index.md`**: Structured YAML frontmatter (primary URL, custom `urlLabel`, `mirrors`, optional `socials` map for `discord`/`telegram`/`x`/`instagram`/`facebook`/`youtube`/`tiktok`/`whatsapp`, `status`, `aliases`, `language`, `type`, `nsfw`, `badges`, `tags`, optional `closedYear`, `successorSlug`, `summary`, `alert`, `lastChecked`) plus Indonesian review sections (`## Pros`, `## Cons`, `## Notes`, optional `## Alert`).
 - **`icon.png`** *(optional)*: Auto-detected square PNG (`24x24` / `32x32` / `64x64`, **<= 10 KB**). Falls back to WibuPedia's default icon if omitted.
-- **`preview.webp`** *(optional)*: Auto-detected 16:9 WebP screenshot (**<= 250 KB**), shown on the site's detail page (`/s/<slug>/`).
+- **`preview.webp` / `preview1..5.webp`** *(optional)*: Auto-detected 16:9 WebP screenshots (up to **5** files, **<= 250 KB** each), shown on the site's detail page (`/s/<slug>/`).
 - **Ranking (`sites/<category>/_rank.txt`)**: Plain-text list of active/unstable slugs (1 per line; line 1 = rank `#1`). Re-ranking only requires editing `_rank.txt`.
 - **Zero-Move Graveyard**: Sites with `status: dead` or `status: moved` remain inside their native `sites/<category>/<slug>/` folder (preserving Git history and category context), are removed from `_rank.txt`, and are automatically aggregated into `/graveyard/`.
 
