@@ -12,6 +12,3 @@ closedYear: 2025
 successorSlug: shinigami
 alert: Domain lama komiktap.in sudah tidak aktif. Gunakan situs penerus aktif yang tercantum di bawah.
 ---
-
-## Notes
-Domain lama tidak lagi dapat diakses akibat pemblokiran berulang dan tim penerjemah beralih ke platform lain.
