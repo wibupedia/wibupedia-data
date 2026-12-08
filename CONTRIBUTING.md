@@ -188,9 +188,10 @@ Add a key to `badges` in `categories.json`:
 
 2. Create `sites/<id>/_rank.txt` and at least one site bundle `sites/<id>/<slug>/index.md`.
 
-### 6. Updating `about.md` or `changelog.json`
+### 6. Updating `about.md`, `faq.md`, or `changelog.json`
 
 - **`about.md`**: Use `## Heading` sections with plain paragraphs and `-` bullet lists. Keep `## Disclaimer` intact.
+- **`faq.md`**: Use `## Question` headings (in Indonesian) with plain paragraphs, `-` bullet lists, inline `` `code` ``, and `[label](url)` links. At least one `##` heading is required.
 - **`changelog.json`**: Array of `{ "date": "YYYY-MM-DD", "changes": [...] }` objects ordered newest-first. Supported `action` values: `add`, `rank`, `update`, `domain`, `rename`, `dead`, `remove`.
 
 ---
@@ -204,7 +205,7 @@ node .github/scripts/validate.mjs
 ```
 
 Pull Requests targeting `main` automatically run `.github/workflows/validate-pr.yml`, which verifies:
-- Valid JSON syntax and schema in `categories.json` (`schemaVersion: 1`) and `changelog.json`, plus presence of `about.md`.
+- Valid JSON syntax and schema in `categories.json` (`schemaVersion: 1`) and `changelog.json`, plus presence of `about.md` and `faq.md` (with at least one `##` heading).
 - Unique category IDs (kebab-case, no reserved route collisions) and valid `kind`, `homepageTier`, `badges`, and `filterTags`.
 - Valid YAML frontmatter, required fields, URL format (`http://` or `https://`), and allowed enum values (`status`, `type`, `language`, registered `badges`).
 - Globally unique kebab-case folder slugs across all categories, and valid `successorSlug` targets.

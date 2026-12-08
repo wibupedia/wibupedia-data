@@ -4,7 +4,7 @@ import path from 'node:path';
 const root = process.cwd();
 const errors = [];
 
-const RESERVED_ROUTES = new Set(['s', 'graveyard', 'changelog', 'about', 'data', 'static']);
+const RESERVED_ROUTES = new Set(['s', 'graveyard', 'changelog', 'about', 'faq', 'data', 'static']);
 const ALLOWED_KINDS = new Set(['directory', 'graveyard']);
 const ALLOWED_TIERS = new Set(['primary', 'secondary', 'tab']);
 const ALLOWED_STATUS = new Set(['active', 'unstable', 'moved', 'dead']);
@@ -160,8 +160,14 @@ if (catDoc) {
   }
 }
 
-// 2. Validate about.md & changelog.json
+// 2. Validate about.md, faq.md & changelog.json
 if (!fs.existsSync(path.join(root, 'about.md'))) fail('Missing required file: about.md');
+if (!fs.existsSync(path.join(root, 'faq.md'))) {
+  fail('Missing required file: faq.md');
+} else {
+  const faqRaw = fs.readFileSync(path.join(root, 'faq.md'), 'utf8');
+  if (!/^##\s+.+/m.test(faqRaw)) fail('faq.md: must contain at least one ## question heading');
+}
 const changelog = readJson('changelog.json');
 if (changelog && !Array.isArray(changelog)) fail('changelog.json: root must be an array');
 

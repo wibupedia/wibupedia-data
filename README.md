@@ -2,13 +2,14 @@
 
 Public, community-editable source database for **WibuPedia** — a lightweight, curated directory and review index of Indonesian-language anime, manga, manhwa, donghua, light novel, apps, database, and ACG resources.
 
-WibuPedia is **100% data-driven**: categories, badges, filter tags, rankings, site reviews, assets, `/about/`, and `/changelog/` are all compiled directly from this repository. Merging a Pull Request to `main` automatically validates the dataset and triggers a production rebuild.
+WibuPedia is **100% data-driven**: categories, badges, filter tags, rankings, site reviews, assets, `/faq/`, `/about/`, and `/changelog/` are all compiled directly from this repository. Merging a Pull Request to `main` automatically validates the dataset and triggers a production rebuild.
 
 ## Repository Structure (Per-Site Bundle Pattern)
 
 ```text
 wibupedia-data/
 ├── about.md                  # Content for /about/ (parsed by ## Heading sections)
+├── faq.md                    # Indonesian Q&A for /faq/ (parsed by ## Question headings)
 ├── categories.json           # Section definitions, order, homepage tiers, badges registry & filterTags
 ├── changelog.json            # Structured diff log for /changelog/
 ├── sites/
@@ -67,9 +68,10 @@ Each site is a self-contained folder under its category:
 - **Ranking (`sites/<category>/_rank.txt`)**: Plain-text list of active/unstable slugs (1 per line; line 1 = rank `#1`). Re-ranking only requires editing `_rank.txt`.
 - **Zero-Move Graveyard**: Sites with `status: dead` or `status: moved` remain inside their native `sites/<category>/<slug>/` folder (preserving Git history and category context), are removed from `_rank.txt`, and are automatically aggregated into `/graveyard/`.
 
-### 4. About & Changelog
+### 4. About, FAQ & Changelog
 
 - **`about.md`**: Markdown file parsed by `## Heading` sections to render `/about/` (including the `## Disclaimer` block). Last revised date is auto-derived from Git history.
+- **`faq.md`**: Indonesian Q&A Markdown file parsed by `## Question` headings to render `/faq/` as native `<details>`/`<summary>` dropdowns with `FAQPage` JSON-LD. Last revised date is auto-derived from Git history.
 - **`changelog.json`**: Structured array of dated change entries (`add`, `rank`, `update`, `domain`, `rename`, `dead`, `remove`) rendered on `/changelog/`.
 
 ## Local Validation
@@ -80,7 +82,7 @@ Before opening a Pull Request, run the zero-dependency validator (requires **Nod
 node .github/scripts/validate.mjs
 ```
 
-This checks `categories.json`, `changelog.json`, `about.md`, YAML frontmatter, global slug uniqueness, `_rank.txt` parity, URL formats, enum values, badge keys, `successorSlug` targets, and `icon.png` / `preview.webp` file size budgets.
+This checks `categories.json`, `changelog.json`, `about.md`, `faq.md`, YAML frontmatter, global slug uniqueness, `_rank.txt` parity, URL formats, enum values, badge keys, `successorSlug` targets, and `icon.png` / `preview.webp` file size budgets.
 
 ## Contributing
 
