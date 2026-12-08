@@ -6,7 +6,6 @@ status: active
 aliases: [bakatsuki]
 language: [id-tl, en, multi]
 type: unofficial
-nsfw: false
 badges: [ln]
 tags: [no-mtl, no-ads]
 ---

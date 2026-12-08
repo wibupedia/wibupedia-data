@@ -6,7 +6,6 @@ status: active
 aliases: [otakudesu tv, otaku desu]
 language: [id-sub]
 type: unofficial
-nsfw: false
 tags: [self-host, hard-sub, fast-release]
 ---
 

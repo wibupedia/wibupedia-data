@@ -6,7 +6,6 @@ status: active
 aliases: [doronime id]
 language: [id-sub]
 type: unofficial
-nsfw: false
 badges: [fansub]
 tags: [hard-sub, fansub, download-only]
 ---

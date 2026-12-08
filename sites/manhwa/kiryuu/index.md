@@ -6,7 +6,6 @@ status: active
 aliases: [kiryuu id]
 language: [id-tl]
 type: unofficial
-nsfw: false
 tags: [fast-update, scans]
 ---
 

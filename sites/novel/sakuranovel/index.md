@@ -6,7 +6,6 @@ status: active
 aliases: [sakura novel]
 language: [id-tl]
 type: unofficial
-nsfw: false
 badges: [ln]
 tags: [fast-update, no-mtl, epub-pdf]
 ---

@@ -6,7 +6,6 @@ status: active
 aliases: [donghub vip]
 language: [id-sub]
 type: unofficial
-nsfw: false
 tags: [sub-indo, self-host]
 ---
 

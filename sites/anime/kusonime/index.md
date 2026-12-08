@@ -6,7 +6,6 @@ status: active
 aliases: [kuso, kusonime]
 language: [id-sub]
 type: unofficial
-nsfw: false
 tags: [download-only, no-ads, hard-sub]
 ---
 

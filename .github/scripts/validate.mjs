@@ -216,7 +216,7 @@ if (catDoc?.categories) {
       if (data.type !== undefined && data.type !== null && data.type !== '' && !ALLOWED_TYPES.has(data.type)) {
         fail(`${label}: invalid type "${data.type}"`);
       }
-      if (typeof data.nsfw !== 'boolean') fail(`${label}: nsfw must be boolean`);
+      if (data.nsfw !== undefined && typeof data.nsfw !== 'boolean') fail(`${label}: nsfw must be boolean`);
 
       const isDead = DEAD_STATUSES.has(data.status);
       if (isDead) {

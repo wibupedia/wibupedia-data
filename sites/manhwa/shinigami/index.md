@@ -6,7 +6,6 @@ status: active
 aliases: [shinigami, shini]
 language: [id-tl]
 type: unofficial
-nsfw: false
 tags: [fast-update, scans, modern]
 ---
 

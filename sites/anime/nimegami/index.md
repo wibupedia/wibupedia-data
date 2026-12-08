@@ -6,7 +6,6 @@ status: active
 aliases: [nimegami id]
 language: [id-sub]
 type: unofficial
-nsfw: false
 tags: [hard-sub, no-ads, modern]
 ---
 

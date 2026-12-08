@@ -6,7 +6,6 @@ status: active
 aliases: [meio novel]
 language: [id-tl]
 type: unofficial
-nsfw: false
 badges: [ln]
 tags: [fast-update, epub-pdf]
 ---

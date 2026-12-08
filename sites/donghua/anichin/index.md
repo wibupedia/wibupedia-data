@@ -6,7 +6,6 @@ status: active
 aliases: [anichin id]
 language: [id-sub]
 type: unofficial
-nsfw: false
 tags: [sub-indo, hard-sub, 1080p]
 ---
 

@@ -6,7 +6,6 @@ status: moved
 aliases: [komiktap]
 language: [id-tl]
 type: unofficial
-nsfw: false
 tags: [scans, manhwa]
 closedYear: 2025
 successorSlug: shinigami

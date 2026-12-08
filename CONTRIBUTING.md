@@ -41,7 +41,7 @@ Each site lives in its own folder under `sites/<category>/<slug>/`:
 | `aliases` | `string[]` | No | Alternate names/spellings indexed for instant search (e.g. `[sameha, samehadaku tv]`). |
 | `language` | `string[]` | Yes | Non-empty array of: `id-sub`, `id-dub`, `id-tl`, `en`, `multi`. |
 | `type` | `string` | Yes | One of: `legal`, `unofficial`, `fansub`, `community`, `tool`. |
-| `nsfw` | `boolean` | Yes | `true` or `false`. Hidden unless user enables NSFW mode. Sites inside an `nsfw: true` category automatically inherit `nsfw: true`. |
+| `nsfw` | `boolean` | No | Default `false`. Set `true` for adult content (hidden unless user enables NSFW mode). Sites inside an `nsfw: true` category automatically inherit `nsfw: true`. |
 | `badges` | `string[]` | No | Inline row badges (max 2 recommended). Every key **must** exist in `categories.json` → `badges`. |
 | `tags` | `string[]` | Yes | Array of kebab-case tags (`^[a-z0-9-]+$`). Can be empty `[]`. See **Two-Tier Tag Policy** below. |
 | `closedYear` | `number \| null` | No | 4-digit year for `dead` / `moved` sites (e.g. `2025`). Omitting or `null` renders as `Unknown` and sorts after known years. |

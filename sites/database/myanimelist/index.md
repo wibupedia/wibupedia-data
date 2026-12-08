@@ -5,7 +5,6 @@ urlLabel: myanimelist.net
 status: active
 aliases: [mal]
 language: [en]
-nsfw: false
 badges: [anime, manga]
 tags: [database, tracker, anime, manga]
 ---

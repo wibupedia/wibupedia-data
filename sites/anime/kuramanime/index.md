@@ -16,7 +16,6 @@ status: active
 aliases: [kurama, kuramanime net]
 language: [id-sub]
 type: unofficial
-nsfw: false
 badges: [fansub]
 tags: [sub-indo, hard-sub, self-host, fansub, modern]
 ---

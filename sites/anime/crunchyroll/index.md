@@ -6,7 +6,6 @@ status: active
 aliases: [cr, crunchy]
 language: [id-sub, en, multi]
 type: official
-nsfw: false
 badges: [legal]
 tags: [legal, soft-sub, modern, self-host]
 ---

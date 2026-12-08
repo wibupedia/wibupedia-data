@@ -6,7 +6,6 @@ status: active
 aliases: [mdex]
 language: [id-tl, en, multi]
 type: unofficial
-nsfw: false
 tags: [scans, no-ads, modern, multi-lang]
 ---
 

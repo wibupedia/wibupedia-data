@@ -9,7 +9,6 @@ status: active
 aliases: [komik cast]
 language: [id-tl]
 type: unofficial
-nsfw: false
 tags: [fast-update, scans, modern]
 ---
 

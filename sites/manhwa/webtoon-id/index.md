@@ -6,7 +6,6 @@ status: active
 aliases: [webtoon, line webtoon]
 language: [id-tl]
 type: official
-nsfw: false
 badges: [legal]
 tags: [legal, no-ads, modern, official-rips]
 ---

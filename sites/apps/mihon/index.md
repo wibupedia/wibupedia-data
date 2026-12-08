@@ -6,7 +6,6 @@ status: active
 aliases: [tachiyomi]
 language: [multi]
 type: official
-nsfw: false
 badges: [manga, app]
 tags: [android, manga, open-source, no-ads]
 ---

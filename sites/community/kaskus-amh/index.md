@@ -5,7 +5,6 @@ urlLabel: kaskus.co.id/forum/25
 status: active
 aliases: [amh, anime manga haven]
 language: [id-tl]
-nsfw: false
 badges: [anime, manga]
 tags: [forum, indonesia, community]
 ---
