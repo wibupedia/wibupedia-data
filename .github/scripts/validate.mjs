@@ -260,6 +260,16 @@ if (catDoc?.categories) {
           for (const m of data.mirrors) {
             const u = typeof m === 'string' ? m : m?.url;
             if (!u || !URL_RE.test(u)) fail(`${label}: invalid mirror url "${u}"`);
+            if (m && typeof m === 'object') {
+              for (const k of Object.keys(m)) {
+                if (k !== 'url' && k !== 'label' && k !== 'archive') {
+                  fail(`${label}: unknown mirror field "${k}"`);
+                }
+              }
+              if ('label' in m && 'archive' in m) {
+                fail(`${label}: mirror cannot define both "label" and "archive"`);
+              }
+            }
           }
         }
       }

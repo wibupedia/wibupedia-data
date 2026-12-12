@@ -35,7 +35,7 @@ Each site lives in its own folder under `sites/<category>/<slug>/`:
 | `name` | `string` | Yes | Display name (max 40 characters recommended). |
 | `url` | `string` | Yes | Primary canonical URL starting with `https://` or `http://`. |
 | `urlLabel` | `string` | No | Custom button label for primary URL (e.g. `samehadaku.now`). Defaults to hostname if omitted. |
-| `mirrors` | `(string \| { label, url })[]` | No | Backup/alternative domains. Use `{ label, url }` for clean button labels (e.g. `.care`, `Backup`, `No DNS`); plain URL strings auto-fallback to hostname. |
+| `mirrors` | `(string \| { label, url } \| { archive, url })[]` | No | Backup/alternative domains. Use `{ label, url }` for clean button labels (e.g. `.care`, `Backup`, `No DNS`), or `{ archive, url }` (e.g. `archive: Web Archive`) for historical/archive snapshots (rendered in warm amber with a white `mdi:pillar` icon; cannot combine `label` and `archive`). Plain URL strings auto-fallback to hostname. |
 | `socials` | `Record<string, string>` | No | Optional map of official social media URLs (`https://...`). Supported keys: `discord`, `telegram`, `x`, `instagram`, `facebook`, `youtube`, `tiktok`, `whatsapp`. |
 | `status` | `string` | Yes | `active`, `unstable`, `moved`, or `dead`. |
 | `aliases` | `string[]` | No | Alternate names/spellings indexed for instant search (e.g. `[sameha, samehadaku tv]`). |
