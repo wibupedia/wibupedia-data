@@ -4,7 +4,6 @@ url: https://www.youtube.com/@MuseIndonesia
 urlLabel: Youtube
 status: active
 aliases: [muse id, muse asia]
-language: [id-sub, id-dub]
 type: official
 badges: [legal]
 tags: [legal, hard-sub]

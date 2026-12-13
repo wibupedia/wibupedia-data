@@ -7,7 +7,6 @@ mirrors:
     url: https://web.archive.org/web/20180413172028/http://awsubs.co/
 status: dead
 aliases: [aw subs, anime world subs]
-language: [id-sub]
 type: unofficial
 badges: [fansub]
 tags: [hard-sub, fansub]

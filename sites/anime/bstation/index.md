@@ -4,7 +4,6 @@ url: https://www.bilibili.tv/id
 urlLabel: bilibili.tv
 status: active
 aliases: [bilibili, bilibili tv]
-language: [id-sub, id-dub, multi]
 type: official
 badges: [legal]
 tags: [legal, self-host, soft-sub, modern]

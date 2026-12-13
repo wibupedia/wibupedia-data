@@ -4,7 +4,6 @@ url: https://kusonime.com/
 urlLabel: kusonime.com
 status: active
 aliases: [kuso, kusonime]
-language: [id-sub]
 type: unofficial
 tags: [download-only, no-ads, hard-sub]
 ---

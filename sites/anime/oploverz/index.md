@@ -7,7 +7,6 @@ mirrors:
     url: https://oploverz.diy/
 status: active
 aliases: [oploverz id, op loverz]
-language: [id-sub]
 type: unofficial
 badges: [fansub]
 tags: [hard-sub, modern, fast-release]

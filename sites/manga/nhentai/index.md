@@ -4,7 +4,6 @@ url: https://nhentai.net/
 urlLabel: nhentai.net
 status: active
 aliases: [nhentai, doujin]
-language: [multi]
 type: unofficial
 nsfw: true
 badges: [hentai]

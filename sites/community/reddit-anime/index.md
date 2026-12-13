@@ -4,7 +4,6 @@ url: https://www.reddit.com/r/anime/
 urlLabel: reddit.com/r/anime
 status: active
 aliases: [reddit anime]
-language: [en]
 badges: [anime]
 tags: [forum, community, discussion]
 ---

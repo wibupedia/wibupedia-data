@@ -11,7 +11,6 @@ const ALLOWED_STATUS = new Set(['active', 'unstable', 'moved', 'dead']);
 const DEAD_STATUSES = new Set(['dead', 'moved']);
 const ALLOWED_TYPES = new Set(['official', 'unofficial']);
 const ALLOWED_SOCIALS = new Set(['discord', 'telegram', 'x', 'instagram', 'facebook', 'youtube', 'tiktok', 'whatsapp']);
-const ALLOWED_LANGS = new Set(['id-sub', 'id-dub', 'id-tl', 'en', 'multi']);
 const ALLOWED_BADGE_TONES = new Set(['neutral', 'positive', 'danger']);
 const KEBAB_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const URL_RE = /^https?:\/\/.+/;
@@ -212,7 +211,9 @@ if (catDoc?.categories) {
 
       if (!data.name) fail(`${label}: missing name`);
       if (!data.url || !URL_RE.test(data.url)) fail(`${label}: invalid url "${data.url}"`);
-      if (!ALLOWED_STATUS.has(data.status)) fail(`${label}: invalid status "${data.status}"`);
+      if (data.status !== undefined && data.status !== null && data.status !== '' && !ALLOWED_STATUS.has(data.status)) {
+        fail(`${label}: invalid status "${data.status}"`);
+      }
       if (data.type !== undefined && data.type !== null && data.type !== '' && !ALLOWED_TYPES.has(data.type)) {
         fail(`${label}: invalid type "${data.type}"`);
       }
@@ -225,14 +226,6 @@ if (catDoc?.categories) {
       } else {
         activeSlugs.add(slug);
         activeCount++;
-      }
-
-      if (!Array.isArray(data.language) || data.language.length === 0) {
-        fail(`${label}: language must be a non-empty array`);
-      } else {
-        for (const l of data.language) {
-          if (!ALLOWED_LANGS.has(l)) fail(`${label}: invalid language "${l}"`);
-        }
       }
 
       if (!Array.isArray(data.tags)) {
@@ -319,7 +312,7 @@ if (catDoc?.categories) {
       }
     }
 
-    // Validate _rank.txt against active/unstable site bundles only
+    // Validate _rank.txt (all active/unstable sites required; dead/moved sites optional)
     const rankPath = path.join(catDir, '_rank.txt');
     if (!fs.existsSync(rankPath)) {
       fail(`Missing sites/${cat.id}/_rank.txt`);
@@ -333,10 +326,8 @@ if (catDoc?.categories) {
       for (const slug of rankLines) {
         if (rankSet.has(slug)) fail(`sites/${cat.id}/_rank.txt: duplicate slug "${slug}"`);
         rankSet.add(slug);
-        if (deadSlugs.has(slug)) {
-          fail(`sites/${cat.id}/_rank.txt: dead/moved site "${slug}" must not appear in _rank.txt`);
-        } else if (!activeSlugs.has(slug)) {
-          fail(`sites/${cat.id}/_rank.txt: slug "${slug}" has no matching active site folder`);
+        if (!activeSlugs.has(slug) && !deadSlugs.has(slug)) {
+          fail(`sites/${cat.id}/_rank.txt: slug "${slug}" has no matching site folder`);
         }
       }
       for (const slug of activeSlugs) {

@@ -4,7 +4,6 @@ url: https://komiktap.in/
 urlLabel: komiktap.in
 status: moved
 aliases: [komiktap]
-language: [id-tl]
 type: unofficial
 tags: [scans, manhwa]
 closedYear: 2025

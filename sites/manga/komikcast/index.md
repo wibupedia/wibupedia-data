@@ -7,7 +7,6 @@ mirrors:
     url: https://komikcast.cz/
 status: active
 aliases: [komik cast]
-language: [id-tl]
 type: unofficial
 tags: [fast-update, scans, modern]
 ---

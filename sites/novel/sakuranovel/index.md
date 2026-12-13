@@ -4,7 +4,6 @@ url: https://sakuranovel.id/
 urlLabel: sakuranovel.id
 status: active
 aliases: [sakura novel]
-language: [id-tl]
 type: unofficial
 badges: [ln]
 tags: [fast-update, no-mtl, epub-pdf]

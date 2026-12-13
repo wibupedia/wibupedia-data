@@ -9,7 +9,7 @@ This guide covers editorial rules, the complete data schema, step-by-step workfl
 ## Editorial Rules & Inclusion Criteria
 
 1. **No paid placements**: Rankings are decided strictly by usability, stability, catalog quality, and community feedback.
-2. **Indonesian focus**: Sites must provide Indonesian-language content (`id-sub`, `id-dub`, `id-tl`) or actively serve the Indonesian ACG community.
+2. **Indonesian focus**: Sites must provide Indonesian-language content (Sub Indo, Dub Indo, Bahasa Indonesia) or actively serve the Indonesian ACG community.
 3. **Accessible from Indonesia**: Verify the site manually. If DNS or VPN is required due to Indonesian ISP blocking, state it clearly in `## Notes`.
 4. **Review language**: Write `## Pros`, `## Cons`, `## Notes`, and `alert` / `## Alert` in clear, concise **Indonesian**.
 5. **No malware or phishing**: Never submit deceptive clones, scam sites, or malicious redirects.
@@ -37,10 +37,9 @@ Each site lives in its own folder under `sites/<category>/<slug>/`:
 | `urlLabel` | `string` | No | Custom button label for primary URL (e.g. `samehadaku.now`). Defaults to hostname if omitted. |
 | `mirrors` | `(string \| { label, url } \| { archive, url })[]` | No | Backup/alternative domains. Use `{ label, url }` for clean button labels (e.g. `.care`, `Backup`, `No DNS`), or `{ archive, url }` (e.g. `archive: Web Archive`) for historical/archive snapshots (rendered in warm amber with a white `mdi:pillar` icon; cannot combine `label` and `archive`). Plain URL strings auto-fallback to hostname. |
 | `socials` | `Record<string, string>` | No | Optional map of official social media URLs (`https://...`). Supported keys: `discord`, `telegram`, `x`, `instagram`, `facebook`, `youtube`, `tiktok`, `whatsapp`. |
-| `status` | `string` | Yes | `active`, `unstable`, `moved`, or `dead`. |
+| `status` | `string` | No | Optional: `active`, `unstable`, `moved`, or `dead`. Omit if a status label isn't needed (e.g. `database`, `community`). Sites with `dead` or `moved` always appear in `/graveyard/` and may also optionally stay in `_rank.txt`. |
 | `aliases` | `string[]` | No | Alternate names/spellings indexed for instant search (e.g. `[sameha, samehadaku tv]`). |
-| `language` | `string[]` | Yes | Non-empty array of: `id-sub`, `id-dub`, `id-tl`, `en`, `multi`. |
-| `type` | `string` | Yes | One of: `legal`, `unofficial`, `fansub`, `community`, `tool`. |
+| `type` | `string` | No | Optional: `official` or `unofficial`. Omit when not applicable (e.g. `community`, `database`). |
 | `nsfw` | `boolean` | No | Default `false`. Set `true` for adult content (hidden unless user enables NSFW mode). Sites inside an `nsfw: true` category automatically inherit `nsfw: true`. |
 | `badges` | `string[]` | No | Inline row badges (max 2 recommended). Every key **must** exist in `categories.json` → `badges`. |
 | `tags` | `string[]` | Yes | Array of kebab-case tags (`^[a-z0-9-]+$`). Can be empty `[]`. See **Two-Tier Tag Policy** below. |
@@ -84,7 +83,6 @@ mirrors:
     url: https://samehadaku.mba/
 status: active
 aliases: [sameha, samehadaku tv]
-language: [id-sub]
 type: unofficial
 nsfw: false
 badges: [fansub]
@@ -111,8 +109,8 @@ Sangat disarankan menggunakan uBlock Origin atau DNS (1.1.1.1 / AdGuard DNS) aga
 ### 2. Re-ranking Sites
 
 - Edit `sites/<category>/_rank.txt` directly — move slugs up or down without modifying individual `index.md` files.
-- Every `active` and `unstable` site in `sites/<category>/` must appear **exactly once** in `_rank.txt`.
-- Never include `dead` or `moved` slugs in `_rank.txt`.
+- Every non-dead site in `sites/<category>/` must appear **exactly once** in `_rank.txt`.
+- Sites with `status: dead` or `moved` always appear in `/graveyard/`; adding them to `_rank.txt` is optional if you want them shown in the category ranking as well.
 
 ### 3. Updating Domains or Mirrors
 
@@ -128,7 +126,7 @@ Indonesian ACG sites frequently rotate domains due to ISP blocks:
 Do **not** move the folder to a `dead` directory. Keeping it in its native category preserves Git history and allows `/graveyard/` to filter by original category:
 
 1. Keep `sites/<category>/<slug>/` in place.
-2. Remove `<slug>` from `sites/<category>/_rank.txt`.
+2. Remove `<slug>` from `sites/<category>/_rank.txt` (or keep it in `_rank.txt` if it should appear in both the category ranking and `/graveyard/`).
 3. Update `index.md`: set `status: dead` (or `status: moved`), and optionally add `closedYear`, `successorSlug`, `alert`, and closure details in `## Notes`:
 
 ```markdown
@@ -138,7 +136,6 @@ url: https://komiktap.in/
 urlLabel: komiktap.in
 status: moved
 aliases: [komiktap]
-language: [id-tl]
 type: unofficial
 nsfw: false
 tags: [scans, manhwa]

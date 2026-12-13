@@ -7,7 +7,6 @@ mirrors:
     url: https://v2.samehadaku.how/
 status: active
 aliases: [sameha, samehadaku tv]
-language: [id-sub]
 type: unofficial
 badges: [fansub]
 tags: [hard-sub, fansub, fast-release]

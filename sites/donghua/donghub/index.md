@@ -4,7 +4,6 @@ url: https://donghub.vip/
 urlLabel: donghub.vip
 status: active
 aliases: [donghub vip]
-language: [id-sub]
 type: unofficial
 tags: [sub-indo, self-host]
 ---

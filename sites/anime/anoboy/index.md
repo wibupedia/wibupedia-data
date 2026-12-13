@@ -7,7 +7,6 @@ mirrors:
     url: https://anoboy.at/
 status: active
 aliases: [anoboy id]
-language: [id-sub]
 type: unofficial
 badges: [fansub]
 tags: [hard-sub, fansub]

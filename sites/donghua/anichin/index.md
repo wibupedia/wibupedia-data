@@ -4,7 +4,6 @@ url: https://anichin.cafe/
 urlLabel: anichin.cafe
 status: active
 aliases: [anichin id]
-language: [id-sub]
 type: unofficial
 tags: [sub-indo, hard-sub, 1080p]
 ---

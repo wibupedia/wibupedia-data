@@ -2,9 +2,7 @@
 name: AniList
 url: https://anilist.co/
 urlLabel: anilist.co
-status: active
 aliases: [al, anilist co]
-language: [en]
 badges: [anime, manga]
 tags: [database, tracker, modern, no-ads]
 ---

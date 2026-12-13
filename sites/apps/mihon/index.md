@@ -4,7 +4,6 @@ url: https://mihon.app/
 urlLabel: mihon.app
 status: active
 aliases: [tachiyomi]
-language: [multi]
 type: official
 badges: [manga, app]
 tags: [android, manga, open-source, no-ads]

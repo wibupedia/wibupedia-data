@@ -4,7 +4,6 @@ url: https://aniyomi.org/
 urlLabel: aniyomi.org
 status: active
 aliases: [aniyomi app]
-language: [multi]
 type: official
 badges: [anime, manga]
 tags: [android, anime, manga, open-source, no-ads]

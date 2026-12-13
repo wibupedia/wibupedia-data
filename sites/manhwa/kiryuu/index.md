@@ -4,7 +4,6 @@ url: https://kiryuu.id/
 urlLabel: kiryuu.id
 status: active
 aliases: [kiryuu id]
-language: [id-tl]
 type: unofficial
 tags: [fast-update, scans]
 ---

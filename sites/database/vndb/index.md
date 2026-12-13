@@ -2,9 +2,7 @@
 name: VNDB
 url: https://vndb.org/
 urlLabel: vndb.org
-status: active
 aliases: [visual novel database]
-language: [en, multi]
 badges: [vn]
 tags: [database, visual-novel, no-ads]
 ---

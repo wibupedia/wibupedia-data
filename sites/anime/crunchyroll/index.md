@@ -4,7 +4,6 @@ url: https://www.crunchyroll.com/id/
 urlLabel: crunchyroll.com
 status: active
 aliases: [cr, crunchy]
-language: [id-sub, en, multi]
 type: official
 badges: [legal]
 tags: [legal, soft-sub, modern, self-host]

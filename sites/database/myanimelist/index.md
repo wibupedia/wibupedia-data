@@ -2,9 +2,7 @@
 name: MyAnimeList
 url: https://myanimelist.net/
 urlLabel: myanimelist.net
-status: active
 aliases: [mal]
-language: [en]
 badges: [anime, manga]
 tags: [database, tracker, anime, manga]
 ---

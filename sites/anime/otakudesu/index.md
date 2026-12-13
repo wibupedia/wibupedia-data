@@ -4,7 +4,6 @@ url: https://otakudesu.blog/
 urlLabel: otakudesu.blog
 status: active
 aliases: [otakudesu tv, otaku desu]
-language: [id-sub]
 type: unofficial
 tags: [self-host, hard-sub, fast-release]
 ---

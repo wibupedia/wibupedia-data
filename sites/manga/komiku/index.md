@@ -4,7 +4,6 @@ url: https://komiku.id/
 urlLabel: komiku.id
 status: active
 aliases: [komiku id]
-language: [id-tl]
 type: unofficial
 tags: [fast-update, scans]
 ---

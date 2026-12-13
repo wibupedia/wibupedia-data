@@ -4,7 +4,6 @@ url: https://kotatsu.app/
 urlLabel: kotatsu.app
 status: active
 aliases: [kotatsu app]
-language: [multi]
 type: official
 badges: [manga, app]
 tags: [android, manga, open-source, no-ads]

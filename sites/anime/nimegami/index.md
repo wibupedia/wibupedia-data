@@ -4,7 +4,6 @@ url: https://nimegami.id/
 urlLabel: nimegami.id
 status: active
 aliases: [nimegami id]
-language: [id-sub]
 type: unofficial
 tags: [hard-sub, no-ads, modern]
 ---

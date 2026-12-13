@@ -4,7 +4,6 @@ url: https://www.webtoons.com/id/
 urlLabel: webtoons.com/id
 status: active
 aliases: [webtoon, line webtoon]
-language: [id-tl]
 type: official
 badges: [legal]
 tags: [legal, no-ads, modern, official-rips]

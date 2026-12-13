@@ -4,7 +4,6 @@ url: https://mangadex.org/
 urlLabel: mangadex.org
 status: active
 aliases: [mdex]
-language: [id-tl, en, multi]
 type: unofficial
 tags: [scans, no-ads, modern, multi-lang]
 ---

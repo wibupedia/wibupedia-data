@@ -4,7 +4,6 @@ url: https://www.baka-tsuki.org/
 urlLabel: baka-tsuki.org
 status: active
 aliases: [bakatsuki]
-language: [id-tl, en, multi]
 type: unofficial
 badges: [ln]
 tags: [no-mtl, no-ads]

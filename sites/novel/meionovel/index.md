@@ -4,7 +4,6 @@ url: https://meionovel.id/
 urlLabel: meionovel.id
 status: active
 aliases: [meio novel]
-language: [id-tl]
 type: unofficial
 badges: [ln]
 tags: [fast-update, epub-pdf]

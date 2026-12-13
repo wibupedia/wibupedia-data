@@ -14,7 +14,6 @@ socials:
   facebook: https://www.facebook.com/KuramanimeID
 status: active
 aliases: [kurama, kuramanime net]
-language: [id-sub]
 type: unofficial
 badges: [fansub]
 tags: [sub-indo, hard-sub, self-host, fansub, modern]

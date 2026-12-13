@@ -4,7 +4,6 @@ url: https://shinigami.ae/
 urlLabel: shinigami.ae
 status: active
 aliases: [shinigami, shini]
-language: [id-tl]
 type: unofficial
 tags: [fast-update, scans, modern]
 ---

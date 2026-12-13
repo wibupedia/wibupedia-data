@@ -4,7 +4,6 @@ url: https://doronime.id/
 urlLabel: doronime.id
 status: active
 aliases: [doronime id]
-language: [id-sub]
 type: unofficial
 badges: [fansub]
 tags: [hard-sub, fansub, download-only]
