@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-13T18:01:11+07:00",
+    "action": "rank",
+    "category": "manga",
+    "slug": "komikcast",
+    "prevRank": 1,
+    "newRank": 2
+  },
+  {
+    "date": "2026-12-13T18:01:11+07:00",
+    "action": "rank",
+    "category": "manga",
+    "slug": "komiku",
+    "prevRank": 5,
+    "newRank": 6
+  },
+  {
+    "date": "2026-12-13T18:01:11+07:00",
+    "action": "rank",
+    "category": "manga",
+    "slug": "mangadex",
+    "prevRank": 2,
+    "newRank": 3
+  },
+  {
+    "date": "2026-12-13T18:01:11+07:00",
+    "action": "rank",
+    "category": "manga",
+    "slug": "mangaplus",
+    "prevRank": 3,
+    "newRank": 4
+  },
+  {
+    "date": "2026-12-13T18:01:11+07:00",
+    "action": "rank",
+    "category": "manga",
+    "slug": "nhentai",
+    "prevRank": 4,
+    "newRank": 5
+  },
+  {
     "date": "2026-11-29",
     "action": "add",
     "category": "anime",
