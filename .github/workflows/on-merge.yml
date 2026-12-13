@@ -32,7 +32,11 @@ jobs:
             git push
           fi
       - name: Trigger Cloudflare Pages Deploy Hook
-        if: secrets.CF_DEPLOY_HOOK != ''
         env:
           CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
-        run: curl -fsS -X POST "$CF_DEPLOY_HOOK"
+        run: |
+          if [ -n "$CF_DEPLOY_HOOK" ]; then
+            curl -fsS -X POST "$CF_DEPLOY_HOOK"
+          else
+            echo "CF_DEPLOY_HOOK secret not set; skipping deploy hook."
+          fi
