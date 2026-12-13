@@ -4,7 +4,7 @@ import path from 'node:path';
 const root = process.cwd();
 const errors = [];
 
-const RESERVED_ROUTES = new Set(['s', 'graveyard', 'changelog', 'about', 'faq', 'data', 'static']);
+const RESERVED_ROUTES = new Set(['s', 'graveyard', 'changelog', 'stats', 'about', 'faq', 'data', 'static', 'api']);
 const ALLOWED_KINDS = new Set(['directory', 'graveyard']);
 const ALLOWED_TIERS = new Set(['primary', 'secondary', 'tab']);
 const ALLOWED_STATUS = new Set(['active', 'unstable', 'moved', 'dead']);
