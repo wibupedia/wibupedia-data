@@ -10,9 +10,8 @@ tags: [legal, self-host, soft-sub, modern]
 ---
 
 ## Pros
-- Koleksi lumayan lengkap
-- Dukungan upload user jika animenya tidak ada
+- Library Medium (Lisensi)
+- Dukungan upload user jika anime ber lisensi resmi tidak ada
 
 ## Cons
 - Episode terbaru/resolusi 1080p perlu Premium
-- Beberapa episode vulgar di cut/sensor
