@@ -165,6 +165,12 @@ for (const [slug, next] of nextSites) {
     continue;
   }
 
+  // Handle 2-step commits (index.md pushed first without _rank.txt, then _rank.txt added next)
+  if (!prev.isDead && !next.isDead && !prev.rank && next.rank) {
+    generated.push({ date: commitDate, action: 'add', category: next.category, slug, rank: next.rank, domain: next.domain });
+    continue;
+  }
+
   if (prev.category !== next.category) {
     generated.push({ date: commitDate, action: 'move', slug, prevCategory: prev.category, category: next.category });
   }

@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-13T18:01:11+07:00",
+    "action": "add",
+    "category": "manga",
+    "slug": "voratoon",
+    "rank": 1,
+    "domain": "voratoon.co"
+  },
+  {
+    "date": "2026-12-13T18:01:11+07:00",
     "action": "rank",
     "category": "manga",
     "slug": "komikcast",
