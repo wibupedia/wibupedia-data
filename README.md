@@ -1,10 +1,19 @@
-# wibupedia-data
+<div align="center">
 
-Database **WibuPedia** - index website otaku indonesia.
+<img src="assets/wibupedia.png" alt="WibuPedia" width="160" />
 
-WibuPedia bersifat **data-driven**: kategori, badge, filter tag, ranking, review situs, `/faq/`, `/about/`, dan `/changelog/` semuanya dibangun dari repositori ini.
+# [WibuPedia](https://wibupedia.pages.dev/)
 
-## Struktur Repositori
+<p>
+  <strong>Indonesian Otaku Website Index.</strong>
+</p>
+
+</div>
+
+> [!NOTE]
+> WibuPedia bersifat **data-driven**: kategori, badge, filter tag, ranking, review situs, `/faq/`, `/about/`, dan `/changelog/` semuanya dibangun dari repositori ini.
+
+## Structure Repo
 
 ```text
 wibupedia-data/
@@ -18,14 +27,14 @@ wibupedia-data/
 │       └── <slug>/           # 1 folder bundle per situs
 │           ├── index.md      # Data detail site
 │           ├── icon.png      # Icon PNG (<= 10 KB)
-│           └── preview.webp  # screenshot Website WebP 16:9 (maks 5, <= 250 KB/file)
+│           └── preview.webp  # Screenshot Website WebP 16:9 (Max 5, <= 250 KB/file)
 └── .github/
     ├── ISSUE_TEMPLATE/       
     ├── scripts/              # Validator tanpa dependency (validate.mjs) & auto-changelog
     └── workflows/            # Validasi PR & auto-changelog + deploy hook Cloudflare Pages
 ```
 
-## Validasi Local
+## Validate Local
 
 Sebelum buka PR, jalankan validator:
 
@@ -33,7 +42,7 @@ Sebelum buka PR, jalankan validator:
 node .github/scripts/validate.mjs
 ```
 
-## Kontribusi
+## Contribution
 
-- **Add/Edit situs, mirror, update ranking?** Baca **[CONTRIBUTING.md](./CONTRIBUTING.md)**
+- **Add/Edit sites, mirror, update ranking?** Baca **[CONTRIBUTING.md](./CONTRIBUTING.md)**
 - **Lapor link rusak / situs mati tanpa buka PR?** Buka Issue **[Report Site / Broken Link](.github/ISSUE_TEMPLATE/report-site.yml)**

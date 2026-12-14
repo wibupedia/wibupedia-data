@@ -1,6 +1,6 @@
 ## Rules & Kriteria
 
-1. **Fokus Indonesia / 40% Contentnya berbahasa indonesia / Punya lebih dari ±1000 judul berbahasa indonesia**
+1. **Fokus Indonesia / 40% Contentnya ada indonesia / Punya lebih dari ±1000 judul berbahasa indonesia**
 2. **Bisa diakses dari Indonesia**
 3. **Bebas malware / phishing**
 
@@ -169,7 +169,7 @@ Untuk menambah badge baru, tambahkan key di `badges` pada `categories.json`:
 
 ---
 
-## Validasi Lokal & CI Otomatis
+## Validate Local
 
 Jalankan validator sebelum push:
 
@@ -177,7 +177,7 @@ Jalankan validator sebelum push:
 node .github/scripts/validate.mjs
 ```
 
-Setiap Pull Request ke `main` otomatis menjalankan `.github/workflows/validate-pr.yml` untuk nge cek:
+Tiap Pull Request ke `main` otomatis menjalankan `.github/workflows/validate-pr.yml` untuk cek:
 - Sintaks & skema JSON pada `categories.json` (`schemaVersion: 1`) dan `changelog.json`, `about.md` & `faq.md`.
 - Uniq ID kategori (kebab-case, ga nabrak rute reserved), `kind`, `homepageTier`, `badges`, dan `filterTags`.
 - Validitas frontmatter YAML, field wajib, format URL (`http://` / `https://`), enum (`status`, `type`, key `mirrors` `url`/`label`/`archive`, platform `socials`).
