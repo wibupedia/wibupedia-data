@@ -9,9 +9,7 @@ badges: [legal]
 tags: [legal, hard-sub]
 ---
 
-## Pros
-- Judul ber lisensi cukup banyak
-
 ## Cons
-- Rata-rata cuman anime populer/terbaru
+- Library Kecil
+- Rata-rata anime populer/musim ini
 - Anime jadul kurang banyak
