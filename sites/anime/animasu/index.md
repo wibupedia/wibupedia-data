@@ -1,7 +1,7 @@
 ---
 name: Animasu
 url: https://animasu.me/
-urlLabel: animasu.me
+urlLabel: Main Link
 mirrors:
   - label: v21.animasu.dog
     url: https://v21.animasu.dog/
