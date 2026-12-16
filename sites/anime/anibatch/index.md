@@ -1,0 +1,12 @@
+---
+name: Anibatch
+url: https://anibatch.moe/
+urlLabel: anibatch.moe
+status: active
+type: unofficial
+tags: [self-host, hard-sub, modern]
+---
+
+## Pros
+- Library Besar
+- Self host lancar walau anime lama
