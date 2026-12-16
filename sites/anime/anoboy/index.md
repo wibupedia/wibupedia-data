@@ -1,7 +1,7 @@
 ---
 name: Anoboy
 url: https://anoboy.com/
-urlLabel: anoboy.com
+urlLabel: Main Link
 mirrors:
   - label: .art
     url: https://anoboy.art/

@@ -1,7 +1,7 @@
 ---
 name: Oploverz
 url: https://oploverz.mov/
-urlLabel: oploverz.mov
+urlLabel: Main Link
 mirrors:
   - label: oploverz.xin
     url: https://oploverz.xin/

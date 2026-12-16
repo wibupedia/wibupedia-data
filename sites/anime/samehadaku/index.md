@@ -1,7 +1,7 @@
 ---
 name: Samehadaku
 url: https://samehadaku.care/
-urlLabel: samehadaku.care
+urlLabel: Main Link
 mirrors:
   - label: v1.samehadaku.si
     url: https://v1.samehadaku.si/

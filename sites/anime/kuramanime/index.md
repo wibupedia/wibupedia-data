@@ -1,7 +1,7 @@
 ---
 name: Kuramanime
 url: https://shortku.in/kuramanime/
-urlLabel: Link Kuramanime
+urlLabel: Main Link
 mirrors:
   - label: v21.kuramanime.how
     url: https://v21.kuramanime.how/
