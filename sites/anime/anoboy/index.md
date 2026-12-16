@@ -18,5 +18,5 @@ tags: [hard-sub, fansub]
 ## Cons
 - UI tua
 - Iklan banyak
-- Kebanyakan cuman anime-anime populer
+- Kebanyakan cuman anime² populer
 - Link anime lama suka mati
