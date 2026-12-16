@@ -3,8 +3,8 @@ name: Oploverz
 url: https://oploverz.mov/
 urlLabel: oploverz.mov
 mirrors:
-  - label: oploverz.diy
-    url: https://oploverz.diy/
+  - label: oploverz.xin
+    url: https://oploverz.xin/
 status: active
 aliases: [oploverz id, op loverz]
 type: unofficial
@@ -13,9 +13,9 @@ tags: [hard-sub, modern, fast-release]
 ---
 
 ## Pros
-- Update cukup cepat
+- Library Medium
 
 ## Cons
-- Library sedikit. kebanyakan anime populer
-- Stream servenrya sedikit
-- Judul lama streamnya banyak yang mati
+- Kebanyakan anime populer
+- Stream servernya sedikit
+- Link series lama banyak yang mati
