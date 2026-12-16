@@ -10,10 +10,8 @@ tags: [hard-sub, fansub, download-only]
 ---
 
 ## Pros
-- Update lumayan  cepat
-- Subtitle editing bagus
-- Lumayan banyak judul niche
+- Library Medium
 
 ## Cons
 - Harus Download, gada stream langsung
-- Link Download sulit
+- Link Download ribet
