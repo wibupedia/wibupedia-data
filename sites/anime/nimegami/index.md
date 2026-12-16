@@ -9,9 +9,8 @@ tags: [hard-sub, no-ads, modern]
 ---
 
 ## Pros
-- Koleksi lumayan banyak
-- Filter lengkap
+- Library Besar
 
 ## Cons
 - Link anime lama banyak yang mati
-- Streaming langsung kadang ga stabil
+- Streaming langsung anime lama kadang ga bisa
