@@ -1,6 +1,6 @@
 ---
 name: Otakudesu
-url: https://otakudesu.blog/
+url: https://otakudesu.show/
 urlLabel: otakudesu.blog
 status: active
 aliases: [otakudesu tv, otaku desu]
