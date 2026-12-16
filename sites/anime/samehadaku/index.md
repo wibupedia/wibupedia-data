@@ -3,8 +3,8 @@ name: Samehadaku
 url: https://samehadaku.care/
 urlLabel: samehadaku.care
 mirrors:
-  - label: v2.samehadaku.how
-    url: https://v2.samehadaku.how/
+  - label: v1.samehadaku.si
+    url: https://v1.samehadaku.si/
 status: active
 aliases: [sameha, samehadaku tv]
 type: unofficial
@@ -13,8 +13,9 @@ tags: [hard-sub, fansub, fast-release]
 ---
 
 ## Pros
-- Library besar
-- Update cukup cepat
+- Library Medium
+- Stream server banyak
+- Download server banyak
 
 ## Cons
-- Stream video langsungh kurang stabil 
+- Iklan melimpah
