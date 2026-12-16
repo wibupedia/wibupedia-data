@@ -11,7 +11,7 @@ tags: [legal, soft-sub, modern, self-host]
 
 ## Pros
 - Library Besar
-- Update cepat
+- Update sangat cepat
 
 ## Cons
 - Wajib langganan berbayar (Premium)
