@@ -1,10 +1,10 @@
 ---
 name: Kuramanime
 url: https://shortku.in/kuramanime/
-urlLabel: v20.kuramanime.ing
+urlLabel: Link Kuramanime
 mirrors:
-  - label: v20.kuramanime.ing
-    url: https://v20.kuramanime.ing/
+  - label: v21.kuramanime.how
+    url: https://v21.kuramanime.how/
   - label: v9.kuramanime.blog
     url: https://v9.kuramanime.blog/
 socials:
@@ -20,8 +20,7 @@ tags: [sub-indo, hard-sub, self-host, fansub, modern]
 ---
 
 ## Pros
-- Judul cukup lengkap
-- Update cepat
+- Library Besar
 
 ## Cons
-- Server stremingnya kadang kurang stabil
+- Server streming kadang kurang stabil
