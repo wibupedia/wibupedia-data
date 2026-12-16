@@ -10,9 +10,9 @@ tags: [legal, soft-sub, modern, self-host]
 ---
 
 ## Pros
-- Update sangat cepat
-- Dukungan Sub Indo
+- Library Besar
+- Update cepat
 
 ## Cons
-- Sebagian besar judul diwajibkan langganan berbayar
+- Wajib langganan berbayar (Premium)
 - Anime lama tidak semuanya ada sub indo
