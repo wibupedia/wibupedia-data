@@ -1,6 +1,7 @@
 kuronime
 kuramanime
 crunchyroll
+animasu
 anibatch
 otakudesu
 nimegami
