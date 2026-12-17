@@ -14,14 +14,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
       - name: Validate data
         run: node .github/scripts/validate.mjs
       - name: Generate changelog from git diff
-        run: node .github/scripts/generate-changelog.mjs
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          if [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+            node .github/scripts/generate-changelog.mjs --base "$BEFORE_SHA" --head "$AFTER_SHA"
+          else
+            node .github/scripts/generate-changelog.mjs --base HEAD~1 --head "$AFTER_SHA"
+          fi
       - name: Commit updated changelog.json
         run: |
           if ! git diff --quiet changelog.json; then

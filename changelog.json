@@ -1,5 +1,177 @@
 [
   {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "anibatch",
+    "rank": 5,
+    "domain": "anibatch.moe"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "animasu",
+    "rank": 4,
+    "domain": "animasu.me"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anoboy",
+    "prevRank": 11,
+    "newRank": 14
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "anoboy",
+    "pros": "+1/-0"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "bstation",
+    "prevRank": 2,
+    "newRank": 9
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "bstation",
+    "pros": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "crunchyroll",
+    "pros": "+1/-1",
+    "cons": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "doronime",
+    "prevRank": 8,
+    "newRank": 11
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "doronime",
+    "pros": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kuramanime",
+    "prevRank": 1,
+    "newRank": 2
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "kuramanime",
+    "pros": "+1/-1",
+    "cons": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "kuronime",
+    "rank": 1,
+    "domain": "kuronime.sbs"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kusonime",
+    "prevRank": 10,
+    "newRank": 13
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "museindonesia",
+    "prevRank": 6,
+    "newRank": 10
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "museindonesia",
+    "pros": "+0/-1",
+    "cons": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "nimegami",
+    "pros": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "oploverz",
+    "prevRank": 9,
+    "newRank": 12
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "oploverz",
+    "pros": "+1/-1",
+    "cons": "+1/-1"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "otakudesu",
+    "prevRank": 5,
+    "newRank": 6
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "domain",
+    "category": "anime",
+    "slug": "otakudesu",
+    "prevDomain": "otakudesu.blog",
+    "newDomain": "otakudesu.show"
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "samehadaku",
+    "prevRank": 4,
+    "newRank": 8
+  },
+  {
+    "date": "2026-12-16T19:51:42+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "samehadaku",
+    "pros": "+1/-1",
+    "cons": "+1/-1"
+  },
+  {
     "date": "2026-12-13T18:01:11+07:00",
     "action": "add",
     "category": "manga",
