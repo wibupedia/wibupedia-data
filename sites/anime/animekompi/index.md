@@ -7,6 +7,9 @@ mirrors:
     url: https://v11.animekompi.sbs/
   - label: s1.animekompi.sbs
     url: https://s1.animekompi.sbs/
+socials:
+  telegram: https://t.me/animekompi_official
+  facebook: https://www.facebook.com/animekompi
 status: active
 type: unofficial
 tags: [self-host, hard-sub]
