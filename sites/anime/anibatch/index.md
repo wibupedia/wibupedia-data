@@ -2,7 +2,7 @@
 name: Anibatch
 url: https://anibatch.moe/
 urlLabel: anibatch.moe
-status: active
+status: unstable
 type: unofficial
 tags: [self-host, hard-sub, modern]
 ---
