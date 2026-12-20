@@ -9,6 +9,7 @@ tags: [hard-sub, fansub]
 ---
 
 ## Pros
+- Library Medium
 - Hentai sub indo terlengkap
 - Ada JAV sub indo
 
