@@ -1,5 +1,205 @@
 [
   {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anibatch",
+    "prevRank": 5,
+    "newRank": 6
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "animasu",
+    "prevRank": 4,
+    "newRank": 5
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "animeinweb",
+    "rank": 1,
+    "domain": "animeinweb.com"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "animekompi",
+    "rank": 16,
+    "domain": "animekompi.link"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "animeplay",
+    "rank": 17,
+    "domain": "anime-play.id"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "anisail",
+    "rank": 18,
+    "domain": "anisail.com"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "anitoki",
+    "rank": 19,
+    "domain": "anitoki.cv"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anoboy",
+    "prevRank": 14,
+    "newRank": 15
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "bstation",
+    "prevRank": 9,
+    "newRank": 10
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "crunchyroll",
+    "prevRank": 3,
+    "newRank": 4
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "doronime",
+    "prevRank": 11,
+    "newRank": 12
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kuramanime",
+    "prevRank": 2,
+    "newRank": 3
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kuronime",
+    "prevRank": 1,
+    "newRank": 2
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kusonime",
+    "prevRank": 13,
+    "newRank": 14
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "museindonesia",
+    "prevRank": 10,
+    "newRank": 11
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "nekopoi",
+    "rank": 20,
+    "domain": "nekopoi.care"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "nimegami",
+    "prevRank": 7,
+    "newRank": 8
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "nimestation",
+    "rank": 21,
+    "domain": "nimestation.app"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "nontonanimeid",
+    "rank": 22,
+    "domain": "s13.nontonanimeid.boats"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "oploverz",
+    "prevRank": 12,
+    "newRank": 13
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "otakudesu",
+    "prevRank": 6,
+    "newRank": 7
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "samehadaku",
+    "prevRank": 8,
+    "newRank": 9
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "sokuja",
+    "rank": 23,
+    "domain": "sokuja.id"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "winbu",
+    "rank": 24,
+    "domain": "winbu.org"
+  },
+  {
+    "date": "2026-12-20T12:02:13+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "ylnime",
+    "rank": 25,
+    "domain": "ylnime.com"
+  },
+  {
     "date": "2026-12-16T19:51:42+07:00",
     "action": "add",
     "category": "anime",
