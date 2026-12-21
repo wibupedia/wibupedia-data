@@ -1,54 +1,27 @@
-## Apa itu WibuPedia? Apakah WibuPedia menghosting video atau manga?
+## Gimana urutan ranking ditentukan?
 
-WibuPedia adalah direktori dan indeks ulasan independen yang dikurasi komunitas untuk situs anime, manga, manhwa, donghua, light novel, aplikasi, database, dan komunitas ACG berbahasa Indonesia.
+Ranking di tiap kategori ditentukan berdasarkan review komunitas. Setiap PR yang mengubah urutan ranking wajib kasih alasannya.
 
-WibuPedia tidak pernah menghosting, mengunggah, menayangkan, atau mendistribusikan file video, komik, maupun konten berhak cipta apa pun. Semua tautan mengarah ke situs pihak ketiga, lengkap dengan catatan kelebihan, kekurangan, dan daftar mirror aktif.
+## Apa ga takut websitenya ketahuan dan kena diblokir?
 
-## Bagaimana cara urutan ranking situs ditentukan?
+Hampir semua situs yang ada di sini udh ada di halaman paling atas Google dan diakses ribuan orang tiap hari. Kalau Website udh populer, cepat/lambat pasti bakal ketahuan dan kena blokir/DMCA, bukan ngambil dari satu daftar link webiste kayak gini. Jadi jangan gampang kemakan omongan orang yang sok gatekeep, adanya daftar ini justru bantu biar ga nyasar ke web phishing, ato mirror palsu. Berdoalah ae biar Kominfo/digi masih ga kerja kaya sekarang Lol
 
-Ranking di setiap kategori ditentukan berdasarkan kurasi komunitas dan editor dengan mempertimbangkan beberapa faktor utama:
+## Kenapa Website ini ga bisa dibuka dan solusinya?
 
-- Kestabilan server, kecepatan akses, dan ketersediaan mirror aktif.
-- Kelengkapan katalog serta kecepatan update rilisan terbaru.
-- Kualitas terjemahan (Sub Indo / Bahasa Indonesia) dan resolusi video atau gambar.
-- Pengalaman pengguna, termasuk tingkat gangguan iklan dan keamanan situs.
+Beberapa situs di Indonesia kena blokir ISP (Internet Positif / DNS Nawala) atau baru saja ganti domain utama.
 
-WibuPedia tidak menerima paid placement atau slot sponsor untuk menaikkan peringkat.
+- Aktifkan DNS-over-HTTPS (DoH) seperti Cloudflare (`1.1.1.1`) atau NextDNS lewat pengaturan browser/HP, atau pakai aplikasi seperti Cloudflare WARP.
+- Kalau semua domain dan mirror tetap tidak bisa dibuka, kemungkinan situs sedang down atau tutup. Bisa laporkan langsung.
 
-## Kenapa situs tertentu tidak bisa dibuka dan bagaimana solusinya?
+## Bagaimana cara laporkan link mati, mirror baru, atau add situs baru?
 
-Beberapa situs di Indonesia diblokir oleh ISP (Internet Positif / DNS Nawala) atau baru saja berganti domain utama.
+- Klik tombol ikon bendera (`Report`) di halaman detail situs mana pun untuk buka form GitHub Issue.
+- Jika ingin edit langsung bisa buka PR `wibupedia-data` dan baca file CONTRIBUTING.md.
 
-- Cek daftar mirror alternatif yang tersedia di kartu situs atau halaman detail situs tersebut.
-- Aktifkan DNS-over-HTTPS (DoH) seperti Cloudflare (`1.1.1.1`) atau NextDNS melalui pengaturan browser/perangkat, atau gunakan aplikasi seperti Cloudflare WARP.
-- Jika semua domain dan mirror tetap tidak bisa diakses, kemungkinan situs sedang down atau tutup — kamu bisa melaporkannya agar segera kami periksa.
+## Kenapa pake domain `.my.id`?
 
-## Apa arti status dan badge pada daftar situs?
+Karena murah. Biar bayarnya masih kuat pake uang sendiri tanpa perlu pasang iklan / minta donasi tiap bulan.
 
-Setiap situs memiliki status operasional dan badge ringkas untuk membantu kamu menilai kondisinya dengan cepat:
+## Apakah WibuPedia cari profit?
 
-- `Active`: Situs aktif, dapat diakses, dan katalognya masih diperbarui.
-- `Unstable`: Situs masih ada, tetapi sering down, lambat, atau jarang update.
-- `Moved`: Situs resmi pindah nama atau berganti domain permanen ke penerusnya.
-- `Dead`: Situs sudah tutup permanen atau tidak lagi beroperasi.
-- `Official`: Platform legal/resmi berlisensi yang tersedia di Indonesia.
-- `NSFW`: Situs memuat konten dewasa dan disembunyikan secara default.
-
-## Apa itu halaman Graveyard?
-
-[Graveyard](/graveyard/) adalah arsip situs-situs ACG yang berstatus `Dead` atau `Moved`. Situs yang sudah tutup tidak langsung dihapus begitu saja agar riwayatnya tetap terdokumentasi dan pengguna bisa menemukan situs penerus (`successor`) jika tersedia.
-
-## Bagaimana cara menampilkan atau menyembunyikan konten NSFW?
-
-Secara default, seluruh situs dan kategori bertanda `NSFW` disembunyikan demi kenyamanan browsing. Kamu bisa mengaktifkannya lewat tombol ikon mata di pojok kanan atas navbar atau melalui toggle `NSFW Content` di menu sidebar. Preferensi ini disimpan secara lokal di browser kamu (`localStorage`) tanpa dikirim ke server mana pun.
-
-## Bagaimana cara melaporkan link mati, mirror baru, atau mengusulkan situs baru?
-
-Kamu bisa berkontribusi langsung dengan dua cara:
-
-- Klik tombol ikon bendera (`Report`) di halaman detail situs mana pun untuk membuka formulir GitHub Issue yang sudah terisi otomatis.
-- Buka Pull Request langsung ke repositori publik `wibupedia-data` sesuai panduan kontribusi di [About](/about/#how-to-contribute).
-
-## Seberapa sering daftar situs dan mirror diperbarui?
-
-Pembaruan dilakukan secara berkala mengikuti laporan komunitas dan pemeriksaan rutin kurator. Semua perubahan—seperti situs baru, pembaruan domain/mirror, perubahan ranking, hingga pemindahan ke Graveyard—tercatat secara transparan di halaman [Changelog](/changelog/).
+Ga. Project ini murni for community, for fun, non-profit, no iklan, no paid placement. Operasionalnya sengaja dibuat seminimal mungkin biar tetap jalan tanpa perlu cari cuan.
