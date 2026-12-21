@@ -4,6 +4,7 @@ url: https://nekopoi.care/
 urlLabel: nekopoi.care
 status: active
 type: unofficial
+nsfw: true
 badges: [hentai]
 tags: [hard-sub, fansub]
 ---
