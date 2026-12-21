@@ -1,17 +1,16 @@
-## About WibuPedia
+## Tentang WibuPedia
 
-WibuPedia is an independent, community-curated directory of Indonesian anime, manga, manhwa, donghua, light novel, fansub, and ACG resources. Every listed site is manually checked and reviewed with practical pros, cons, and mirror tracking.
+WibuPedia adalah Website indeks/direkroti yang dikelola komunitas untuk berbagai situs anime, manga, manhwa, Dll. Tiap situs yang masuk daftar dicek dan di review langsung, dengan plus minus & info link.
 
-## Site Criteria
+## Kriteria Situs
 
-- Accessible from Indonesia (DNS/VPN requirements are noted explicitly if needed).
-- Provides Indonesian-language content (Sub Indo, Dub Indo, Bahasa Indonesia) or actively serves the Indonesian ACG community.
-- Active with a functional catalog and reasonably up-to-date releases.
-- Not phishing, malware-ridden, or purely deceptive toward visitors.
+- Bisa diakses dari Indonesia.
+- Menyediakan konten Ber Bahasa Indonesia.
+- Bukan phishing/malware.
 
-## How to Contribute
+## Cara Berkontribusi
 
-Found a broken domain, a new mirror, or a site worth adding? Submit a report or pull request via our public `wibupedia-data` repository on GitHub, or discuss directly with curators on Discord. Rankings are decided strictly by usability, stability, and reliability — never paid placements.
+Nemu domain mati, mirror baru, atau situs bagus yang belum ada di daftar? Bisa kirim laporan atau Buka PR di repo `wibupedia-data` GitHub, atau kalau bingung bisa lapor di Discord server. Urutan ranking murni berdasarkan kenyamanan, kestabilan, dan kualitas situs.
 
 ## Disclaimer
 
