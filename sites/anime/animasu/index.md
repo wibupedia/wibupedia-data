@@ -12,7 +12,7 @@ tags: [hard-sub]
 ---
 
 ## Pros
-- Library Sangat Besar
+- Library Besar (4800+ Judul)
 
 ## Cons
 - Iklan Melimpah

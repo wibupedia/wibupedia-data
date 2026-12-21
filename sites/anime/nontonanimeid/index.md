@@ -12,6 +12,7 @@ tags: [hard-sub, fansub, self-host]
 
 ## Pros
 - Library Besar (3800+ Judul)
+- Self host
 
 ## Cons
 - Iklan Melimpah

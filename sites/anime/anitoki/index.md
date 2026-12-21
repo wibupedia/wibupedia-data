@@ -8,7 +8,8 @@ tags: [hard-sub, self-host]
 ---
 
 ## Pros
-- Library Besar
+- Library Medium (1900+ Judul)
+- Self host
 - Iklan Sedikit
 
 ## Cons

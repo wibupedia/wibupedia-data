@@ -9,6 +9,7 @@ tags: [self-host, hard-sub, modern]
 
 ## Pros
 - Library Besar
+- Self host
 - Stream sangat lancar
 - Resolusi lengkap 360p - 1080p walaupun anime lama
 

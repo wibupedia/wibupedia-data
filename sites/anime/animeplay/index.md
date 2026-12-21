@@ -10,7 +10,8 @@ tags: [self-host, hard-sub, modern, no-ads]
 ---
 
 ## Pros
-- Library Besar
+- Library Besar (4400+ Judul)
+- Self host
 
 ## Cons
 - Cuman beberapa anime populer self host

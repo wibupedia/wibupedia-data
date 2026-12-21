@@ -13,7 +13,7 @@ tags: [hard-sub, fansub, fast-release]
 ---
 
 ## Pros
-- Library Medium
+- Library Medium (700+ Judul)
 - Stream server banyak
 - Download server banyak
 

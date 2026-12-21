@@ -10,7 +10,7 @@ tags: [hard-sub, fansub, download-only]
 ---
 
 ## Pros
-- Library Medium
+- Library Medium (500+ Judul)
 
 ## Cons
 - Harus Download, gada stream langsung

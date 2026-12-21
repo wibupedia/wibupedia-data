@@ -10,7 +10,8 @@ tags: [legal, self-host, soft-sub, modern]
 ---
 
 ## Pros
-- Library Medium (Lisensi)
+- Library Besar (2000+ Judul)
+- Self host
 - Dukungan upload user jika anime ber lisensi resmi tidak ada
 
 ## Cons

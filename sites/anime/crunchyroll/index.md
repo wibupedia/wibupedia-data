@@ -10,7 +10,8 @@ tags: [legal, soft-sub, modern, self-host]
 ---
 
 ## Pros
-- Library Besar
+- Library Medium (1400+ Judul)
+- Self host
 - Update sangat cepat
 
 ## Cons

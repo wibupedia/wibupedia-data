@@ -10,5 +10,6 @@ tags: [self-host, hard-sub, modern, fansub]
 ---
 
 ## Pros
-- Library Besar
+- Library Besar (2500+ Judul)
+- Self host
 - Stream lancar

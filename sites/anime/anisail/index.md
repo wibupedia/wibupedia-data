@@ -13,7 +13,7 @@ tags: [hard-sub]
 ---
 
 ## Pros
-- Library Sangat besar
+- Library Sangat besar (5500+ Judul)
 - Stream Server Banyak
 
 ## Cons

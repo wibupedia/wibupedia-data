@@ -13,7 +13,7 @@ tags: [hard-sub, fansub]
 ---
 
 ## Pros
-- Library Medium
+- Library Medium (1700+ Judul)
 
 ## Cons
 - UI tua

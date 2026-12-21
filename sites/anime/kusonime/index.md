@@ -8,6 +8,9 @@ type: unofficial
 tags: [download-only, no-ads, hard-sub]
 ---
 
+## Pros
+- Library Sangat besar (5200+ Judul)
+
 ## Cons
 - UI tua
 - Download sulit

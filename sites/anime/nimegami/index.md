@@ -9,7 +9,7 @@ tags: [hard-sub, no-ads, modern]
 ---
 
 ## Pros
-- Library Besar
+- Library Besar (4400+ Judul)
 
 ## Cons
 - Link anime lama banyak yang mati

@@ -20,7 +20,8 @@ tags: [sub-indo, hard-sub, self-host, fansub, modern]
 ---
 
 ## Pros
-- Library Besar
+- Library Besar (4000+ Judul)
+- Self host
 
 ## Cons
 - Server streming kadang kurang stabil

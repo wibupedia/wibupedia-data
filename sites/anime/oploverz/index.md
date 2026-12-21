@@ -13,7 +13,7 @@ tags: [hard-sub, modern, fast-release]
 ---
 
 ## Pros
-- Library Medium
+- Library Medium (700+ Judul)
 
 ## Cons
 - Kebanyakan anime populer

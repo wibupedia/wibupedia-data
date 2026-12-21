@@ -16,5 +16,6 @@ tags: [self-host, hard-sub, modern]
 
 ## Pros
 - Library Medium (800+ Judul)
+- Self host
 - Minim Iklan
 - Resolusi anime (480p - 1080p)

@@ -9,7 +9,8 @@ tags: [self-host, hard-sub, fast-release]
 ---
 
 ## Pros
-- Library besar
+- Library Medium (1800+ Judul)
+- Self host
 - Update cepat
 
 ## Cons

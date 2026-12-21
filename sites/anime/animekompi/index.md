@@ -16,7 +16,8 @@ tags: [self-host, hard-sub]
 ---
 
 ## Pros
-- Library Besar
+- Library Besar (4800+ Judul)
+- Self host
 
 ## Cons
 - Iklan Melimpah
