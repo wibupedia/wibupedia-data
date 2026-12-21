@@ -50,6 +50,19 @@ Tiap situs disimpan dalam 1 folder di `sites/<category>/<slug>/`:
 - `## Notes`
 - `## Alert` - Alternatif dari frontmatter `alert:` untuk peringatan yg panjang.
 
+#### Patokan Ukuran Library (`Pros` / `Cons`)
+
+Format: `- Library <Skala> (<jumlah>+ Judul)` (Contoh: `- Library Medium (1000+ Judul)`).
+
+| Skala | Jumlah Judul | Bagian |
+| :--- | :--- | :--- |
+| Sangat kecil | 1–99 | `## Cons` |
+| Kecil | 100–499 | `## Cons` |
+| Medium | 500–1.999 | `## Pros` |
+| Besar | 2.000–4.999 | `## Pros` |
+| Sangat besar | 5.000–9.999 | `## Pros` |
+| Massive | 10.000+ | `## Pros` |
+
 ---
 
 ## Templete

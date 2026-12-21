@@ -25,3 +25,12 @@ Karena murah. Biar bayarnya masih kuat pake uang sendiri tanpa perlu pasang ikla
 ## Apakah WibuPedia cari profit?
 
 Ga. Project ini murni for community, for fun, non-profit, no iklan, no paid placement. Operasionalnya sengaja dibuat seminimal mungkin biar tetap jalan tanpa perlu cari cuan.
+
+## Cara tentukan ukuran library sebuah website?
+
+- `Sangat kecil`: 1–99 judul
+- `Kecil`: 100–499 judul
+- `Medium`: 500–1.999 judul
+- `Besar`: 2.000–4.999 judul
+- `Sangat besar`: 5.000–9.999 judul
+- `Massive`: 10.000+ judul
