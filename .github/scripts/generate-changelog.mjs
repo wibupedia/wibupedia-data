@@ -4,6 +4,40 @@ import { execFileSync } from 'node:child_process';
 
 const root = process.cwd();
 const DEAD_STATUSES = new Set(['dead', 'moved']);
+const GH_USER_RE = /^[a-z\d](?:[a-z\d]|-(?=[a-z\d])){0,38}$/i;
+
+function cleanGhUser(raw) {
+  const u = String(raw || '').trim().replace(/^@/, '');
+  if (!u || /\[bot\]$/i.test(u) || !GH_USER_RE.test(u)) return null;
+  return u;
+}
+
+function ghUserFromEmail(email) {
+  const m = String(email || '').match(/^(?:\d+\+)?([^@]+)@users\.noreply\.github\.com$/i);
+  return m ? cleanGhUser(m[1]) : null;
+}
+
+function loadEventAuthors() {
+  const bySha = new Map();
+  let fallback = null;
+  const eventPath = process.env.GITHUB_EVENT_PATH;
+  if (eventPath && fs.existsSync(eventPath)) {
+    try {
+      const ev = JSON.parse(fs.readFileSync(eventPath, 'utf8'));
+      for (const c of ev.commits || []) {
+        const u = cleanGhUser(c?.author?.username) || ghUserFromEmail(c?.author?.email);
+        if (c?.id && u) bySha.set(c.id, u);
+      }
+      fallback =
+        cleanGhUser(ev.head_commit?.author?.username) ||
+        ghUserFromEmail(ev.head_commit?.author?.email) ||
+        cleanGhUser(ev.sender?.login) ||
+        cleanGhUser(ev.pusher?.name);
+    } catch {}
+  }
+  if (!fallback) fallback = cleanGhUser(process.env.GITHUB_ACTOR);
+  return { bySha, fallback };
+}
 
 function git(args) {
   return execFileSync('git', args, { encoding: 'utf8', cwd: root }).trimEnd();
@@ -133,16 +167,18 @@ function parseArgs() {
   const args = process.argv.slice(2);
   let base = 'HEAD~1';
   let head = 'HEAD';
+  let author = null;
   let dryRun = false;
   for (let i = 0; i < args.length; i++) {
     if (args[i] === '--base' && args[i + 1]) base = args[++i];
     else if (args[i] === '--head' && args[i + 1]) head = args[++i];
+    else if (args[i] === '--author' && args[i + 1]) author = cleanGhUser(args[++i]);
     else if (args[i] === '--dry-run') dryRun = true;
   }
-  return { base, head, dryRun };
+  return { base, head, author, dryRun };
 }
 
-const { base, head, dryRun } = parseArgs();
+const { base, head, author: cliAuthor, dryRun } = parseArgs();
 
 if (!gitSafe(['rev-parse', '--verify', base])) {
   console.log(`Base ref "${base}" not found; skipping changelog generation.`);
@@ -150,6 +186,25 @@ if (!gitSafe(['rev-parse', '--verify', base])) {
 }
 
 const commitDate = gitSafe(['show', '-s', '--format=%cI', head]) || new Date().toISOString();
+const eventAuthors = loadEventAuthors();
+
+function resolveAuthor(entry) {
+  if (cliAuthor) return cliAuthor;
+  const relPath =
+    entry.action === 'rank'
+      ? `sites/${entry.category}/_rank.txt`
+      : `sites/${entry.category}/${entry.slug}`;
+  const out = gitSafe(['log', '-1', '--format=%H|%ae', head, '--', relPath]);
+  if (out) {
+    const [sha, email] = out.split('|');
+    const fromEvent = eventAuthors.bySha.get(sha);
+    if (fromEvent) return fromEvent;
+    const fromEmail = ghUserFromEmail(email);
+    if (fromEmail) return fromEmail;
+  }
+  return eventAuthors.fallback;
+}
+
 const prevSites = loadSnapshot(base);
 const nextSites = loadSnapshot(head);
 const generated = [];
@@ -213,9 +268,53 @@ for (const [slug, prev] of prevSites) {
   }
 }
 
+function updateContributors() {
+  const shas = (gitSafe(['rev-list', '--no-merges', `${base}..${head}`]) || '')
+    .split(/\r?\n/)
+    .filter(Boolean);
+  if (!shas.length) return 0;
+
+  const delta = new Map();
+  for (const sha of shas) {
+    const email = gitSafe(['show', '-s', '--format=%ae', sha]) || '';
+    if (/\[bot\]/i.test(email)) continue;
+    const u = cliAuthor || eventAuthors.bySha.get(sha) || ghUserFromEmail(email) || eventAuthors.fallback;
+    if (!u) continue;
+    const k = u.toLowerCase();
+    const prev = delta.get(k);
+    delta.set(k, { author: prev ? prev.author : u, commits: (prev ? prev.commits : 0) + 1 });
+  }
+  if (!delta.size) return 0;
+
+  const contribPath = path.join(root, 'contributors.json');
+  const existing = fs.existsSync(contribPath) ? JSON.parse(fs.readFileSync(contribPath, 'utf8')) : [];
+  const merged = new Map();
+  for (const row of existing) {
+    const u = cleanGhUser(row?.author);
+    if (!u) continue;
+    merged.set(u.toLowerCase(), { author: u, commits: Number(row.commits) || 0 });
+  }
+  for (const [k, add] of delta) {
+    const prev = merged.get(k);
+    merged.set(k, { author: prev ? prev.author : add.author, commits: (prev ? prev.commits : 0) + add.commits });
+  }
+  const sorted = [...merged.values()].sort((a, b) => b.commits - a.commits || a.author.localeCompare(b.author));
+  if (!dryRun) {
+    fs.writeFileSync(contribPath, JSON.stringify(sorted, null, 2) + '\n', 'utf8');
+  }
+  return shas.length;
+}
+
+const countedCommits = updateContributors();
+
 if (!generated.length) {
-  console.log('No site/rank changes detected; changelog.json unchanged.');
+  console.log(`No site/rank changes detected; changelog.json unchanged (${countedCommits} commit(s) counted).`);
   process.exit(0);
+}
+
+for (const entry of generated) {
+  const author = resolveAuthor(entry);
+  if (author) entry.author = author;
 }
 
 if (dryRun) {

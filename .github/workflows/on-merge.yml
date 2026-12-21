@@ -30,12 +30,12 @@ jobs:
           else
             node .github/scripts/generate-changelog.mjs --base HEAD~1 --head "$AFTER_SHA"
           fi
-      - name: Commit updated changelog.json
+      - name: Commit updated changelog.json & contributors.json
         run: |
-          if ! git diff --quiet changelog.json; then
+          if [ -n "$(git status --porcelain changelog.json contributors.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add changelog.json
+            git add changelog.json contributors.json
             git commit -m "chore(changelog): auto-update from merge [skip ci]"
             git push
           fi
