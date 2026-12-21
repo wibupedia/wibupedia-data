@@ -165,7 +165,7 @@ Untuk menambah badge baru, tambahkan key di `badges` pada `categories.json`:
 
 - **`about.md`**: Heading `##` dengan paragraf biasa dan daftar `-`. Biarkan bagian `## Disclaimer`.
 - **`faq.md`**: Heading `## Pertanyaan` dalam Bahasa Indonesia, paragraf, daftar `-`, `` `kode` ``, dan link `[text](url)`. Minimal 1 heading `##`.
-- **`changelog.json`**: **Otomatis saat merge ke `main`**.
+- **`changelog.json`**: **Otomatis saat merge ke `main`**. Username akun GitHub kontributor akan otomatis tercatat.
 
 ---
 
