@@ -12,4 +12,4 @@ tags: [legal, hard-sub]
 ## Cons
 - Library Kecil (300+ Judul)
 - Rata-rata anime populer/musim ini
-- Anime jadul kurang banyak
+- Anime lama kurang banyak
