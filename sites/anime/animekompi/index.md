@@ -12,7 +12,7 @@ socials:
   facebook: https://www.facebook.com/animekompi
 status: active
 type: unofficial
-tags: [self-host, hard-sub]
+tags: [self-host, hard-sub, scraper]
 ---
 
 ## Pros
@@ -22,3 +22,4 @@ tags: [self-host, hard-sub]
 ## Cons
 - Iklan Melimpah
 - Campur Donghua
+- Web templete standart animestream pasaran
