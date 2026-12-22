@@ -5,7 +5,7 @@ urlLabel: kusonime.com
 status: active
 aliases: [kuso, kusonime]
 type: unofficial
-tags: [download-only, no-ads, hard-sub]
+tags: [download-only, no-ads, hard-sub, web-ga-niat]
 ---
 
 ## Pros
