@@ -25,3 +25,4 @@ tags: [sub-indo, hard-sub, self-host, fansub, modern]
 
 ## Cons
 - Server streming kadang kurang stabil
+- Iklan Melimpah
