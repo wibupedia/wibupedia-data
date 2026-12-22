@@ -4,7 +4,7 @@
     "new": { "label": "NEW", "tone": "positive" },
     "legal": { "label": "LEGAL", "tone": "positive" },
     "hentai": { "label": "HENTAI", "tone": "danger" },
-    "slop": { "label": "UI AI SLOP", "tone": "danger" },
+    "slop": { "label": "UI SLOP", "tone": "danger" },
     "anime": { "label": "ANIME" },
     "manga": { "label": "MANGA" },
     "manhwa": { "label": "MANHWA" },

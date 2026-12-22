@@ -49,4 +49,4 @@ Kalau pengen cari indeks situs anime, manga, novel, app dalam Bahasa Inggris len
 
 Bedain antara **pake AI buat bantu ngoding** sama **UI AI slop**.
 
-Emang gada yg ngelarang pake AI, badge `UI AI SLOP` di sini bukan soal "pake AI ato ga", tapi kualitas UI & UX nya. Kalo UI generik, full gradient/glow norak, spacing berantakan, fitur setengah jadi, keliatan jelas cuma asal generate tanpa poles, tanpa plan yg matang itu baru namanya slop.
+Emang gada yg ngelarang pake AI, badge `UI SLOP` di sini bukan soal "pake AI ato ga", tapi kualitas UI & UX nya. Kalo UI generik, full gradient/glow norak, spacing berantakan, fitur setengah jadi, keliatan jelas cuma asal generate tanpa poles, tanpa plan yg matang itu baru namanya slop.
