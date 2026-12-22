@@ -1,10 +1,14 @@
 ## Gimana urutan ranking ditentukan?
 
-Ranking di tiap kategori ditentukan berdasarkan review komunitas. Setiap PR yang mengubah urutan ranking wajib kasih alasannya.
+Ranking di tiap kategori ditentukan berdasarkan review komunitas. Setiap PR yang mengubah urutan rank harus kasih alasan.
 
 ## Apa ga takut websitenya ketahuan dan kena diblokir?
 
-Hampir semua situs yang ada di sini udh ada di halaman paling atas Google dan diakses ribuan orang tiap hari. Kalau Website udh populer, cepat/lambat pasti bakal ketahuan dan kena blokir/DMCA, bukan ngambil dari satu daftar link webiste kayak gini. Jadi jangan gampang kemakan omongan orang yang sok gatekeep, adanya daftar ini justru bantu biar ga nyasar ke web phishing, ato mirror palsu. Berdoalah ae biar Kominfo/digi masih ga kerja kaya sekarang Lol
+Hampir semua situs yang ada di sini udh ada di halaman paling atas Google dan udh diakses ribuan orang tiap hari. Kalau Website udh terkenal, cepat/lambat pasti bakal ketahuan dan kena blokir/DMCA, bukan ngambil dari satu daftar link direktori webiste kayak gini.
+
+Jangan gampang kemakan omongan orang yang sok gatekeep, adanya daftar ini justru bantu biar ga nyasar ke web phishing, ato mirror palsu. Berdoalah ae biar Kominfo/digi masih ga kerja kaya sekarang Lol
+
+DAN INGAT... Official gak se tolol yg lu kira.
 
 ## Kenapa Website ini ga bisa dibuka dan solusinya?
 
@@ -18,11 +22,11 @@ Beberapa situs di Indonesia kena blokir ISP (Internet Positif / DNS Nawala) atau
 - Klik tombol ikon bendera (`Report`) di halaman detail situs mana pun untuk buka form GitHub Issue.
 - Jika ingin edit langsung bisa buka PR `wibupedia-data` dan baca file CONTRIBUTING.md.
 
-## Kenapa pake domain `.my.id`?
+## Kenapa pake domain .my.id
 
 Karena murah. Biar bayarnya masih kuat pake uang sendiri tanpa perlu pasang iklan / minta donasi tiap bulan.
 
-## Apakah WibuPedia cari profit?
+## WibuPedia cari profit?
 
 Ga. Project ini murni for community, for fun, non-profit, no iklan, no paid placement. Operasionalnya sengaja dibuat seminimal mungkin biar tetap jalan tanpa perlu cari cuan.
 
@@ -34,3 +38,9 @@ Ga. Project ini murni for community, for fun, non-profit, no iklan, no paid plac
 - `Besar`: 2.000–4.999 judul
 - `Sangat besar`: 5.000–9.999 judul
 - `Massive`: 10.000+ judul
+
+## Kenapa Webnya mirip everythingmoe?
+
+Ya emng referensinya dari [everythingmoe.com](https://everythingmoe.com/)
+
+Kalau pengen cari indeks situs anime, manga, novel, app dalam Bahasa Inggris lengkap, bisa langsung ke [everythingmoe.com](https://everythingmoe.com/)
