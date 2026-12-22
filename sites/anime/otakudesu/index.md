@@ -2,6 +2,8 @@
 name: Otakudesu
 url: https://otakudesu.show/
 urlLabel: otakudesu.blog
+socials:
+  facebook: https://www.facebook.com/otakudesu.fanshare/
 status: active
 aliases: [otakudesu tv, otaku desu]
 type: unofficial
