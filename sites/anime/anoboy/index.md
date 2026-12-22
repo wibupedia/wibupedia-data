@@ -9,7 +9,7 @@ status: active
 aliases: [anoboy id]
 type: unofficial
 badges: [fansub]
-tags: [hard-sub, fansub]
+tags: [hard-sub, fansub, web-ga-niat]
 ---
 
 ## Pros
