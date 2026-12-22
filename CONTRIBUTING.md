@@ -141,7 +141,7 @@ alert: Web AWSubs berhenti beroperasi sejak 2021. Domain lain yg mengatasnamakan
 #### Add Badge
 Badge yang ada saat ini `categories.json`:
 - `positive` (hijau): `new` (`NEW`), `legal` (`LEGAL`)
-- `danger` (merah): `hentai` (`HENTAI`), `18+` (`18+`)
+- `danger` (merah): `hentai` (`HENTAI`), `slop` (`UI AI SLOP`)
 - `neutral` (abu-abu): `anime`, `manga`, `manhwa`, `donghua`, `ln`, `vn`, `fansub`, `app`
 
 Untuk menambah badge baru, tambahkan key di `badges` pada `categories.json`:
