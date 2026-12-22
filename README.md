@@ -2,10 +2,10 @@
 
 <img src="assets/wibupedia.png" alt="WibuPedia" width="160" />
 
-# [WibuPedia](https://wibupedia.pages.dev/)
+# [WibuPedia-Data](https://wibupedia.pages.dev/)
 
 <p>
-  <strong>Indonesian Otaku Website Index.</strong>
+  <strong>Indonesian Otaku Website Index Data.</strong>
 </p>
 
 </div>
@@ -20,7 +20,8 @@ wibupedia-data/
 ├── about.md                  # /about/
 ├── faq.md                    # /faq/
 ├── categories.json           # Kategori, badge & filterTags
-├── changelog.json            # Log /changelog/
+├── changelog.json            # Log /changelog/ (DONT TOUCH)
+├── contributors.json         # Daftar kontributor (DONT TOUCH)
 ├── sites/
 │   └── <category>/
 │       ├── _rank.txt         # (1 slug per baris; baris 1 = rank #1; non-dead wajib, dead/moved opsional)

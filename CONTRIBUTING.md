@@ -174,11 +174,11 @@ Untuk menambah badge baru, tambahkan key di `badges` pada `categories.json`:
 
 2. Buat folder `sites/<id>/`, file `_rank.txt`, dan minimal add 1 sites `sites/<id>/<slug>/index.md`.
 
-### 6. Edit `about.md`, `faq.md`, dan `changelog.json`
+### 6. Edit `about.md`, `faq.md`, `changelog.json`, dan `contributors.json`
 
 - **`about.md`**: Heading `##` dengan paragraf biasa dan daftar `-`. Biarkan bagian `## Disclaimer`.
 - **`faq.md`**: Heading `## Pertanyaan` dalam Bahasa Indonesia, paragraf, daftar `-`, `` `kode` ``, dan link `[text](url)`. Minimal 1 heading `##`.
-- **`changelog.json`**: **Otomatis saat merge ke `main`**. Username akun GitHub kontributor akan otomatis tercatat.
+- **`changelog.json` & `contributors.json`**: **DONT TOUCH**
 
 ---
 
