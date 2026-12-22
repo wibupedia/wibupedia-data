@@ -13,3 +13,4 @@ tags: [self-host, hard-sub, no-ads, modern]
 
 ## Cons
 - Harus login dulu
+- Akun non prem dibatasi 6 episode per hari
