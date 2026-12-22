@@ -8,7 +8,7 @@ mirrors:
 status: active
 aliases: [anime asu]
 type: unofficial
-tags: [hard-sub]
+tags: [hard-sub, scraper]
 ---
 
 ## Pros
@@ -16,3 +16,5 @@ tags: [hard-sub]
 
 ## Cons
 - Iklan Melimpah
+- Gabisa comment
+- Web templete standart animestream pasaran
