@@ -6,7 +6,8 @@ socials:
   facebook: https://www.facebook.com/profile.php?id=61597087745804
 status: active
 type: unofficial
-tags: [self-host, hard-sub, modern, no-ads]
+badges: [slop]
+tags: [self-host, hard-sub, no-ads]
 ---
 
 ## Pros
