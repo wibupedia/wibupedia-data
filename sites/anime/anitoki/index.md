@@ -4,12 +4,13 @@ url: https://anitoki.cv/
 urlLabel: anitoki.cv
 status: active
 type: unofficial
-tags: [hard-sub, self-host]
+badges: [slop]
+tags: [hard-sub, self-host, scraper]
 ---
 
 ## Pros
 - Library Medium (1900+ Judul)
-- Self host
+- Beberapa anime self host
 - Iklan Sedikit
 
 ## Cons
