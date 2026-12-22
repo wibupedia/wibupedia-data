@@ -6,7 +6,7 @@ status: active
 aliases: [kucing hitam]
 type: unofficial
 badges: [new]
-tags: [self-host, hard-sub, modern, fansub]
+tags: [self-host, hard-sub, modern, fansub, scraper]
 ---
 
 ## Pros
