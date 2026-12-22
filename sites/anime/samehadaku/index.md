@@ -5,6 +5,8 @@ urlLabel: Main Link
 mirrors:
   - label: v1.samehadaku.si
     url: https://v1.samehadaku.si/
+socials:
+  telegram: https://t.me/samehadaku_care
 status: active
 aliases: [sameha, samehadaku tv]
 type: unofficial
