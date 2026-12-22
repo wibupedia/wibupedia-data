@@ -13,5 +13,4 @@ tags: [hard-sub, fansub, download-only]
 - Library Medium (500+ Judul)
 
 ## Cons
-- Harus Download, gada stream langsung
 - Link Download ribet
