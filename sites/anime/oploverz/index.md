@@ -5,6 +5,10 @@ urlLabel: Main Link
 mirrors:
   - label: oploverz.xin
     url: https://oploverz.xin/
+socials:
+  telegram: https://t.me/fansuboploverz
+  instagram: https://www.instagram.com/oploverz_plus/
+  facebook: https://www.facebook.com/oploverz.official
 status: active
 aliases: [oploverz id, op loverz]
 type: unofficial
