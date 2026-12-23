@@ -6,7 +6,7 @@ status: active
 aliases: [shueisha, mangaplus]
 type: official
 badges: [legal]
-tags: [legal, fast-update, no-ads, modern, multi-lang, official-rips]
+tags: [manga, legal, fast-update, no-ads, modern, multi-lang, official-rips]
 ---
 
 ## Pros

@@ -2,5 +2,8 @@ voratoon
 komikcast
 mangadex
 mangaplus
-nhentai
 komiku
+hatsu
+shinigami
+webtoon-id
+kiryuu

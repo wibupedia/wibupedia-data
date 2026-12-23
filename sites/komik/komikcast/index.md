@@ -8,7 +8,7 @@ mirrors:
 status: active
 aliases: [komik cast]
 type: unofficial
-tags: [fast-update, scans, modern]
+tags: [manga, manhwa, manhua, fast-update, scans, modern]
 ---
 
 ## Pros

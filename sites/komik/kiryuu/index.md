@@ -5,7 +5,7 @@ urlLabel: kiryuu.id
 status: active
 aliases: [kiryuu id]
 type: unofficial
-tags: [fast-update, scans]
+tags: [manga, manhwa, manhua, fast-update, scans]
 ---
 
 ## Pros

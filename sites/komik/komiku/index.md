@@ -5,7 +5,7 @@ urlLabel: komiku.id
 status: active
 aliases: [komiku id]
 type: unofficial
-tags: [fast-update, scans]
+tags: [manga, manhwa, manhua, fast-update, scans]
 ---
 
 ## Pros

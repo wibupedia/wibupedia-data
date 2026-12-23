@@ -5,7 +5,7 @@ urlLabel: mangadex.org
 status: active
 aliases: [mdex]
 type: unofficial
-tags: [scans, no-ads, modern, multi-lang]
+tags: [manga, manhwa, manhua, scans, no-ads, modern, multi-lang]
 ---
 
 ## Pros

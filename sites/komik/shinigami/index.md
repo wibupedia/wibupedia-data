@@ -5,7 +5,7 @@ urlLabel: shinigami.ae
 status: active
 aliases: [shinigami, shini]
 type: unofficial
-tags: [fast-update, scans, modern]
+tags: [manhwa, fast-update, scans, modern]
 ---
 
 ## Pros

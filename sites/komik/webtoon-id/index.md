@@ -6,7 +6,7 @@ status: active
 aliases: [webtoon, line webtoon]
 type: official
 badges: [legal]
-tags: [legal, no-ads, modern, official-rips]
+tags: [manhwa, legal, no-ads, modern, official-rips]
 ---
 
 ## Pros

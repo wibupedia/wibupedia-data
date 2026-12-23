@@ -40,16 +40,19 @@
       ]
     },
     {
-      "id": "manga",
-      "name": "Manga",
-      "shortName": "Manga",
+      "id": "komik",
+      "name": "Komik",
+      "shortName": "Komik",
       "iconPath": "M9 3V18H12V3H9M12 5L16 18L19 17L15 4L12 5M5 5V18H8V5H5M3 19V21H21V19H3Z",
-      "description": "Daftar situs baca manga Sub Indo dan scanlation pilihan beserta review singkat dan mirror-nya.",
+      "description": "Daftar situs baca komik (manga, manhwa, dan manhua) Sub Indo dan scanlation pilihan beserta review singkat dan mirror-nya.",
       "kind": "directory",
       "homepageTier": "primary",
       "initialLimit": 13,
       "nsfw": false,
       "filterTags": [
+        "manga",
+        "manhwa",
+        "manhua",
         "legal",
         "fast-update",
         "scans",
@@ -58,26 +61,6 @@
         "multi-lang",
         "official-rips",
         "scraper"
-      ]
-    },
-    {
-      "id": "manhwa",
-      "name": "Manhwa",
-      "shortName": "Manhwa",
-      "iconPath": "M9 3V18H12V3H9M12 5L16 18L19 17L15 4L12 5M5 5V18H8V5H5M3 19V21H21V19H3Z",
-      "description": "Daftar situs baca manhwa dan webtoon Bahasa Indonesia pilihan, lengkap dengan catatan dan link aktif.",
-      "kind": "directory",
-      "homepageTier": "primary",
-      "initialLimit": 13,
-      "nsfw": false,
-      "filterTags": [
-        "legal",
-        "fast-update",
-        "scans",
-        "no-ads",
-        "modern",
-        "multi-lang",
-        "official-rips"
       ]
     },
     {
