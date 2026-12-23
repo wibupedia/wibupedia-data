@@ -18,6 +18,9 @@ Tiap situs disimpan dalam 1 folder di `sites/<category>/<slug>/`:
 
 ### Referensi Field Frontmatter (`index.md`)
 
+> [!NOTE]
+> Urutan field frontmatter dan heading `##` boleh bebas, tapi diusahakan ngikuti template di bawah biar konsisten & rapi.
+
 | Field | Tipe | Wajib | Nilai / Aturan |
 | :--- | :--- | :---: | :--- |
 | `slug` *(nama folder)* | `string` | Ya | Unik secara global di semua kategori; format kebab-case (`^[a-z0-9]+(?:-[a-z0-9]+)*$`). |
