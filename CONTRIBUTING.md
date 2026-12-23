@@ -144,12 +144,17 @@ Badge yang ada saat ini `categories.json`:
 - `danger` (merah): `hentai` (`HENTAI`), `slop` (`UI SLOP`)
 - `neutral` (abu-abu): `anime`, `manga`, `manhwa`, `donghua`, `ln`, `vn`, `fansub`, `app`
 
-Untuk menambah badge baru, tambahkan key di `badges` pada `categories.json`:
+Buat add badge baru, tambahkan key di `badges` pada `categories.json`:
 ```json
-"batch": { "label": "BATCH", "tone": "neutral" }
+"batch": { "label": "BATCH", "tone": "neutral" },
+"vip":   { "label": "VIP", "icon": "vip.png", "bg": "#eab308", "color": "#0c0c0d" },
+"crown": { "icon": "crown.png", "title": "Editor's Pick" }
 ```
-- `label` *(wajib)*: text singkat huruf kapital.
-- `tone` *(opsional)*: `"neutral"` (default), `"positive"` (hijau), atau `"danger"` (merah).
+- `label` *(wajib kalo tanpa `icon`)*: text singkat huruf kapital.
+- `icon` *(opsional)*: name file gambar (`png`/`webp`/`svg`, `<= 10 KB`) di folder `assets/badges/`.
+- `title` *(opsional)*: tooltip / alt text (buat badge icon).
+- `tone` *(opsional)*: `"neutral"` (default), `"positive"` (hijau), `"danger"` (merah).
+- `bg` & `color` *(opsional)*: warna hex custom (mis. `"#2563eb"`, `"#f4f4f2"`) untuk ganti preset `tone`.
 
 #### Add / Edit `filterTags`
 - String kebab-case biasa (Contoh `"no-ads"`) otomatis diformat menjadi Title Case (`No Ads`).
@@ -163,8 +168,7 @@ Untuk menambah badge baru, tambahkan key di `badges` pada `categories.json`:
 | `id` | `string` | Ya | Slug kebab-case. Tidak boleh tabrakan dengan rute reserved: `s`, `graveyard`, `changelog`, `stats`, `faq`, `about`, `data`, `static`, `api`. |
 | `name` | `string` | Ya | Nama lengkap kategori. |
 | `shortName` | `string` | Ya | Label singkat buat tab navigasi & dropdown search. |
-| `icon` | `string` | Ya | Ikon Pictogrammers MDI. |
-| `iconPath` | `string` | Tidak | Raw SVG `<path d="...">` (`viewBox="0 0 24 24"`). |
+| `iconPath` | `string` | Ya | Raw SVG `d="..."` (`viewBox="0 0 24 24"`). |
 | `description` | `string` | Ya | Deskripsi kategori buat SEO. |
 | `kind` | `string` | Tidak | `"directory"` (default). |
 | `homepageTier` | `string` | Ya | `"primary"` (Spotlight + 2 kolom di `/`), `"secondary"` (Card 3 kolom di `/`), atau `"tab"` (hanya di navigasi). |
