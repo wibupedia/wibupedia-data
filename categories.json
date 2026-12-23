@@ -24,7 +24,7 @@
       "description": "Daftar situs nonton dan download anime Sub Indo pilihan, lengkap dengan plus minus dan mirror aktif.",
       "kind": "directory",
       "homepageTier": "primary",
-      "initialLimit": 11,
+      "initialLimit": 14,
       "nsfw": false,
       "filterTags": [
         "legal",
@@ -154,7 +154,7 @@
       "name": "Community",
       "shortName": "Community",
       "iconPath": "M15,4V11H5.17L4,12.17V4H15M16,2H3A1,1 0 0,0 2,3V17L6,13H16A1,1 0 0,0 17,12V3A1,1 0 0,0 16,2M21,6H19V15H6V17A1,1 0 0,0 7,18H18L22,22V7A1,1 0 0,0 21,6Z",
-      "description": "Forum dan komunitas anime, manga, serta kultur otaku di Indonesia.",
+      "description": "Forum dan community anime, manga, serta kultur otaku di Indonesia.",
       "kind": "directory",
       "homepageTier": "secondary",
       "initialLimit": 5,

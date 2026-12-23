@@ -1,6 +1,6 @@
-## Tentang WibuPedia
+## About WibuPedia
 
-WibuPedia adalah Website indeks/direkroti yang dikelola komunitas untuk berbagai situs anime, manga, manhwa, Dll. Tiap situs yang masuk daftar dicek dan di review langsung, dengan plus minus & info link.
+WibuPedia adalah Website indeks/direkroti yang dikelola community untuk berbagai situs anime, manga, manhwa, Dll. Tiap situs yang masuk daftar dicek dan di review langsung, dengan plus minus & info link.
 
 ## Kriteria Situs
 
@@ -8,7 +8,7 @@ WibuPedia adalah Website indeks/direkroti yang dikelola komunitas untuk berbagai
 - Menyediakan konten Ber Bahasa Indonesia.
 - Bukan phishing/malware.
 
-## Cara Berkontribusi
+## Contribution
 
 Nemu domain mati, mirror baru, atau situs bagus yang belum ada di daftar? Bisa kirim laporan atau Buka PR di repo `wibupedia-data` GitHub, atau kalau bingung bisa lapor di Discord server. Urutan ranking murni berdasarkan kenyamanan, kestabilan, dan kualitas situs.
 

@@ -1,6 +1,6 @@
 ## Gimana urutan ranking ditentukan?
 
-Ranking di tiap kategori ditentukan berdasarkan review komunitas. Setiap PR yang mengubah urutan rank harus kasih alasan.
+Ranking di tiap kategori ditentukan berdasarkan review community. Tiap PR yang mengubah urutan rank harus kasih alasan.
 
 ## Apa ga takut websitenya ketahuan dan kena diblokir?
 
