@@ -20,4 +20,3 @@ tags: [scans, modern, official-rips, fast-update]
 ## Pros
 - Library Massive (10.000+ Judul)
 - Beberapa comic, update setara raw asli (Ofiicial Rip)
-- Iklan tidak mengganggu
