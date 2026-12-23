@@ -1,20 +1,12 @@
 ---
 name: Komikcast
-url: https://komikcast.li/
-urlLabel: komikcast.li
-mirrors:
-  - label: .cz
-    url: https://komikcast.cz/
-status: active
+url: https://komikcast.to/
+urlLabel: komikcast.to
+status: moved
 aliases: [komik cast]
 type: unofficial
 tags: [manga, manhwa, manhua, fast-update, scans, modern]
+closedYear: 2026
+successorSlug: voratoon
+alert: Komikcast sudah ReBrand ke Voratoon, web yang mengatasnamakan komikcast adalah palsu.
 ---
-
-## Pros
-- Katalog manga, manhwa, dan manhua Bahasa Indonesia sangat besar
-- Update chapter cepat dengan mode baca vertikal yang nyaman
-
-## Cons
-- Iklan banner cukup padat jika tidak menggunakan adblocker
-- Domain sesekali berpindah karena pemblokiran ISP

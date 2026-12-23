@@ -15,6 +15,3 @@ tags: [hard-sub, fansub]
 closedYear: 2021
 alert: Web AWSubs berhenti beroperasi sejak 2021. Domain lain yg mengatasnamakan Awsubs adalah fake.
 ---
-
-## Notes
-Salah satu Fansub legendaris Indonesia yang resmi pensiun pada 2021 setelah bertahun-tahun merilis anime Sub Indo berkualitas.
