@@ -1,5 +1,102 @@
 [
   {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "hatsu",
+    "prevRank": 6,
+    "newRank": 5,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "kiryuu",
+    "prevRank": 9,
+    "newRank": 8,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "dead",
+    "category": "komik",
+    "slug": "komikcast",
+    "domain": "komikcast.to",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "domain",
+    "category": "komik",
+    "slug": "komikcast",
+    "prevDomain": "komikcast.li",
+    "newDomain": "komikcast.to",
+    "mirrors": "-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "update",
+    "category": "komik",
+    "slug": "komikcast",
+    "pros": "+0/-1",
+    "cons": "+0/-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "komiku",
+    "prevRank": 5,
+    "newRank": 4,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "mangadex",
+    "prevRank": 3,
+    "newRank": 2,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "mangaplus",
+    "prevRank": 4,
+    "newRank": 3,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "shinigami",
+    "prevRank": 7,
+    "newRank": 6,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "webtoon-id",
+    "prevRank": 8,
+    "newRank": 7,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T22:23:37+07:00",
+    "action": "remove",
+    "category": "komik",
+    "slug": "komiktap-old",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-23T21:05:47+07:00",
     "action": "update",
     "category": "anime",
