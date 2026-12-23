@@ -24,7 +24,7 @@
       "description": "Daftar situs nonton dan download anime Sub Indo pilihan, lengkap dengan plus minus dan mirror aktif.",
       "kind": "directory",
       "homepageTier": "primary",
-      "initialLimit": 14,
+      "initialLimit": 13,
       "nsfw": false,
       "filterTags": [
         "legal",
