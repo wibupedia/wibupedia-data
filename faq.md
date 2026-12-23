@@ -2,7 +2,7 @@
 
 Ranking di tiap kategori ditentukan berdasarkan review community. Tiap PR yang mengubah urutan rank harus kasih alasan.
 
-## Apa ga takut websitenya ketahuan dan kena diblokir?
+## Apa ga takut websitenya ketahuan dan kena blokir?
 
 Hampir semua situs yang ada di sini udh ada di halaman paling atas Google dan udh diakses ribuan orang tiap hari. Kalau Website udh terkenal, cepat/lambat pasti bakal ketahuan dan kena blokir/DMCA, bukan ngambil dari satu daftar link direktori webiste kayak gini.
 
