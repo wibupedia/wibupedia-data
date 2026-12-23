@@ -54,14 +54,14 @@ Tiap situs disimpan dalam 1 folder di `sites/<category>/<slug>/`:
 
 Format: `- Library <Skala> (<jumlah>+ Judul)` (Contoh: `- Library Medium (1000+ Judul)`).
 
-| Skala | Jumlah Judul | Bagian |
-| :--- | :--- | :--- |
-| Sangat kecil | 1–99 | `## Cons` |
-| Kecil | 100–499 | `## Cons` |
-| Medium | 500–1.999 | `## Pros` |
-| Besar | 2.000–4.999 | `## Pros` |
-| Sangat besar | 5.000–9.999 | `## Pros` |
-| Massive | 10.000+ | `## Pros` |
+| Skala | Anime | Komik | Bagian |
+| :--- | :--- | :--- | :--- |
+| Sangat kecil | 1–99 | 1–499 | `## Cons` |
+| Kecil | 100–499 | 500–1.499 | `## Cons` |
+| Medium | 500–1.999 | 1.500–4.999 | `## Pros` |
+| Besar | 2.000–4.999 | 5.000–9.999 | `## Pros` |
+| Sangat besar | 5.000–9.999 | 10.000–19.999 | `## Pros` |
+| Massive | 10.000+ | 20.000+ | `## Pros` |
 
 ---
 

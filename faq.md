@@ -32,12 +32,16 @@ Ga. Project ini murni for community, for fun, non-profit, no iklan, no paid plac
 
 ## Cara tentukan ukuran library sebuah website?
 
-- `Sangat kecil`: 1–99 judul
-- `Kecil`: 100–499 judul
-- `Medium`: 500–1.999 judul
-- `Besar`: 2.000–4.999 judul
-- `Sangat besar`: 5.000–9.999 judul
-- `Massive`: 10.000+ judul
+Dibedakan karena catalog Komik di web umumnya lebih besar
+
+| Skala | Anime | Komik |
+| :--- | :--- | :--- |
+| `Sangat kecil` | 1–99 judul | 1–499 judul |
+| `Kecil` | 100–499 judul | 500–1.499 judul |
+| `Medium` | 500–1.999 judul | 1.500–4.999 judul |
+| `Besar` | 2.000–4.999 judul | 5.000–9.999 judul |
+| `Sangat besar` | 5.000–9.999 judul | 10.000–19.999 judul |
+| `Massive` | 10.000+ judul | 20.000+ judul |
 
 ## Kenapa Webnya mirip everythingmoe?
 
