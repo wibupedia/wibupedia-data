@@ -12,6 +12,8 @@ const DEAD_STATUSES = new Set(['dead', 'moved']);
 const ALLOWED_TYPES = new Set(['official', 'unofficial']);
 const ALLOWED_SOCIALS = new Set(['discord', 'telegram', 'x', 'instagram', 'facebook', 'youtube', 'tiktok', 'whatsapp']);
 const ALLOWED_BADGE_TONES = new Set(['neutral', 'positive', 'danger']);
+const HEX_COLOR_RE = /^#[0-9a-fA-F]{3,8}$/;
+const BADGE_ICON_RE = /^[a-z0-9._-]+\.(png|webp|svg)$/i;
 const KEBAB_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const URL_RE = /^https?:\/\/.+/;
 
@@ -123,11 +125,38 @@ if (catDoc) {
   if (catDoc.badges && typeof catDoc.badges === 'object') {
     for (const [k, def] of Object.entries(catDoc.badges)) {
       badgeKeys.add(k);
-      if (!def || typeof def.label !== 'string' || !def.label.trim()) {
-        fail(`categories.json: badge "${k}" missing label`);
+      const hasLabel = typeof def?.label === 'string' && def.label.trim().length > 0;
+      const hasIcon = typeof def?.icon === 'string' && def.icon.trim().length > 0;
+      if (!def || typeof def !== 'object' || (!hasLabel && !hasIcon)) {
+        fail(`categories.json: badge "${k}" must have non-empty label or icon`);
+        continue;
+      }
+      if (def.label !== undefined && typeof def.label !== 'string') {
+        fail(`categories.json: badge "${k}" label must be a string`);
+      }
+      if (def.title !== undefined && typeof def.title !== 'string') {
+        fail(`categories.json: badge "${k}" title must be a string`);
       }
       if (def.tone && !ALLOWED_BADGE_TONES.has(def.tone)) {
         fail(`categories.json: badge "${k}" invalid tone "${def.tone}"`);
+      }
+      if (def.bg !== undefined && (typeof def.bg !== 'string' || !HEX_COLOR_RE.test(def.bg))) {
+        fail(`categories.json: badge "${k}" invalid hex bg "${def.bg}"`);
+      }
+      if (def.color !== undefined && (typeof def.color !== 'string' || !HEX_COLOR_RE.test(def.color))) {
+        fail(`categories.json: badge "${k}" invalid hex color "${def.color}"`);
+      }
+      if (hasIcon) {
+        if (!BADGE_ICON_RE.test(def.icon)) {
+          fail(`categories.json: badge "${k}" invalid icon filename "${def.icon}" (must be png/webp/svg)`);
+        } else {
+          const iconPath = path.join(root, 'assets/badges', def.icon);
+          if (!fs.existsSync(iconPath)) {
+            fail(`categories.json: badge "${k}" icon not found: assets/badges/${def.icon}`);
+          } else if (fs.statSync(iconPath).size > 10 * 1024) {
+            fail(`categories.json: badge "${k}" icon exceeds 10 KB: assets/badges/${def.icon}`);
+          }
+        }
       }
     }
   }
@@ -144,8 +173,8 @@ if (catDoc) {
       const kind = cat.kind || 'directory';
       if (!ALLOWED_KINDS.has(kind)) fail(`categories.json: "${cat.id}" invalid kind "${kind}"`);
       if (!ALLOWED_TIERS.has(cat.homepageTier)) fail(`categories.json: "${cat.id}" invalid homepageTier "${cat.homepageTier}"`);
-      if (!cat.name || !cat.shortName || !cat.icon || !cat.description) {
-        fail(`categories.json: "${cat.id}" missing required fields (name/shortName/icon/description)`);
+      if (!cat.name || !cat.shortName || !cat.iconPath || !cat.description) {
+        fail(`categories.json: "${cat.id}" missing required fields (name/shortName/iconPath/description)`);
       }
       if (!Array.isArray(cat.filterTags)) {
         fail(`categories.json: "${cat.id}" filterTags must be an array`);
