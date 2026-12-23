@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "oploverz",
+    "cons": "+1/-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "hatsu",
+    "rank": 6,
+    "domain": "hatsu.id",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "kiryuu",
+    "prevCategory": "manhwa",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "komikcast",
+    "prevCategory": "manga",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "komiktap-old",
+    "prevCategory": "manhwa",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "komiku",
+    "prevCategory": "manga",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "mangadex",
+    "prevCategory": "manga",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "mangaplus",
+    "prevCategory": "manga",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "shinigami",
+    "prevCategory": "manhwa",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "voratoon",
+    "prevCategory": "manga",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "domain",
+    "category": "komik",
+    "slug": "voratoon",
+    "prevDomain": "voratoon.co",
+    "newDomain": "voratoon.me",
+    "mirrors": "+2",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "update",
+    "category": "komik",
+    "slug": "voratoon",
+    "pros": "+1/-0",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "move",
+    "slug": "webtoon-id",
+    "prevCategory": "manhwa",
+    "category": "komik",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-23T21:05:47+07:00",
+    "action": "remove",
+    "category": "manga",
+    "slug": "nhentai",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-22T13:57:55+07:00",
     "action": "update",
     "category": "anime",
