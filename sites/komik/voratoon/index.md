@@ -13,8 +13,7 @@ socials:
 status: active
 aliases: [vora]
 type: unofficial
-badges: [manhwa, manga]
-tags: [manga, manhwa, scans, modern, official-rips, fast-update]
+tags: [manga, manhwa, scans, modern, official-rips, fast-update, manhua, scraper]
 ---
 
 ## Pros
