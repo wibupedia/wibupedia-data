@@ -20,6 +20,6 @@ tags: [hard-sub, modern, fast-release]
 - Library Medium (700+ Judul)
 
 ## Cons
-- Kebanyakan anime populer
+- Kebanyakan cuman anime populer
 - Stream servernya sedikit
 - Link series lama banyak yang mati
