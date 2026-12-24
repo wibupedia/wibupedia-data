@@ -1,0 +1,37 @@
+name: 📊 Request Naik / Turun Rank
+description: Usul naik / turunin rank.
+title: "[Rank] "
+labels: ["rank"]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Nama Situs
+      placeholder: "Contoh: samehadaku"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Pengen Naik / Turun
+      options:
+        - Naik
+        - Turun
+    validations:
+      required: true
+
+  - type: input
+    id: target_rank
+    attributes:
+      label: Harusnya Posisi berapa (optional)
+      placeholder: "Contoh: Top 3, di atas ini..."
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Alasan
+      description: Jelaskan kenapa layak di naikan / di turunkan.
+      placeholder: Singkat gpp dan yg penting jelas...
+    validations:
+      required: true

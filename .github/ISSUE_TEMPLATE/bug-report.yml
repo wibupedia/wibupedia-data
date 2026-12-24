@@ -1,0 +1,43 @@
+name: 🐛 Report Bug Website
+description: Lapor UI rusak, error filter/search, DLL.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Di bagian mana
+      options:
+        - UI / Mobile Layout
+        - Search / Filter Tag
+        - Gambar / Icon / Preview Tidak Muncul
+        - Halaman Error / Link Internal Rusak
+        - Lainnya
+    validations:
+      required: true
+
+  - type: input
+    id: page_url
+    attributes:
+      label: Halaman yang Bermasalah
+      placeholder: https://wibupedia.my.id/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Deskripsi singkat
+      description: Jelaskan kenapanya dan harusnya gimana. Boleh kasi screenshot.
+      placeholder: |
+        1. Di halaman ini ...
+        2. Klik ini ...
+        3. Hasilnya ...
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: Device
+      placeholder: "Contoh: Android, Windows / Firefox"

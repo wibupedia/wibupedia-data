@@ -2,11 +2,13 @@
 
 <img src="assets/wibupedia.png" alt="WibuPedia" width="160" />
 
-# [WibuPedia-Data](https://wibupedia.pages.dev/)
+# [WibuPedia-Data](https://wibupedia.my.id/)
 
 <p>
   <strong>Indonesian Otaku Website Index Data.</strong>
 </p>
+
+[![Website](https://img.shields.io/badge/-Website-2c2f33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wibupedia.my.id/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wQSUygFSxR)
 
 </div>
 
@@ -47,4 +49,4 @@ node .github/scripts/validate.mjs
 ## Contribution
 
 - **Add/Edit sites, mirror, update ranking?** Baca **[CONTRIBUTING.md](./CONTRIBUTING.md)**
-- **Lapor link rusak / situs mati tanpa buka PR?** Buka Issue **[Report Site / Broken Link](.github/ISSUE_TEMPLATE/report-site.yml)**
+- **Lapor link rusak, usul situs baru, fitur, atau bug tanpa PR?** Buka **[GitHub Issues](https://github.com/wibupedia/wibupedia-data/issues/new/choose)** atau kalau pusing bisa join discord **[Discord](https://discord.gg/wQSUygFSxR)**

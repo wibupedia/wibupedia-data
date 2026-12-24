@@ -1,0 +1,33 @@
+name: ✨ Request Feature / Categories / Tag
+description: Request fitur baru di website, Categories, tag, atau badge.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Usul
+      options:
+        - Website WibuPedia
+        - Categorie Baru
+        - Filter Tag / Badge Baru
+        - Structure Data
+        - Lainnya
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Deskripsi Usul
+      description: Jelaskan ide fitur.
+      placeholder: Apa yang ingin ditambahkan atau diubah?
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Kenapa Berguna? (opsional)
+      description: Masalah yang diselesaikan / manfaatnya apa.
+      placeholder: "Contoh: Memudahkan cari..."

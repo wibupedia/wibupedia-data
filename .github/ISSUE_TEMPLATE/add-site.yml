@@ -1,0 +1,60 @@
+name: ➕ Request site
+description: Minta Add sites.
+title: "[Add Site] "
+labels: ["new-site"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pastikan situs yg pengen di add memenuhi kriteria & rules di [CONTRIBUTING.md](https://github.com/wibupedia/wibupedia-data/blob/main/CONTRIBUTING.md)
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - Anime
+        - Komik
+        - Donghua
+        - Light Novel
+        - Apps
+        - Database
+        - Community
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Nama Situs
+      placeholder: "Contoh: Samehadaku"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Tipe Situs
+      options:
+        - Unofficial
+        - Official / Legal
+        - Ga tau / Ga yakin
+    validations:
+      required: true
+
+  - type: textarea
+    id: extras
+    attributes:
+      label: Mirror & Sosial Media (opsional)
+      description: Link mirror ato Discord/Telegram/X/IG resmi situs kalo ada.
+      placeholder: |
+        Mirror: https://...
+        Discord: https://discord.gg/...
