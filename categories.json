@@ -48,7 +48,7 @@
       "description": "Daftar situs baca komik (manga, manhwa, dan manhua) TL Indo, review singkat & mirror.",
       "kind": "directory",
       "homepageTier": "primary",
-      "initialLimit": 13,
+      "initialLimit": 11,
       "nsfw": false,
       "filterTags": [
         "manga",
