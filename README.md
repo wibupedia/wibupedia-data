@@ -49,4 +49,4 @@ node .github/scripts/validate.mjs
 ## Contribution
 
 - **Add/Edit sites, mirror, update ranking?** Baca **[CONTRIBUTING.md](./CONTRIBUTING.md)**
-- **Lapor link rusak, usul situs baru, fitur, atau bug tanpa PR?** Buka **[GitHub Issues](https://github.com/wibupedia/wibupedia-data/issues/new/choose)** atau kalau pusing bisa join discord **[Discord](https://discord.gg/wQSUygFSxR)**
+- **Lapor link rusak, usul situs baru, fitur, atau bug tanpa PR?** Buka **[GitHub Issues](https://github.com/wibupedia/wibupedia-data/issues/new/choose)** atau kalau pusing bisa join **[Discord](https://discord.gg/wQSUygFSxR)**
