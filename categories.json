@@ -50,6 +50,7 @@
       "homepageTier": "primary",
       "initialLimit": 11,
       "nsfw": false,
+      "multiFilter": true,
       "filterTags": [
         "manga",
         "manhwa",

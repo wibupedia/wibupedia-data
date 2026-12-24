@@ -313,8 +313,8 @@ if (catDoc?.categories) {
 
       // Auto-detected assets inside site bundle
       const iconPath = path.join(bundleDir, 'icon.png');
-      if (fs.existsSync(iconPath) && fs.statSync(iconPath).size > 10 * 1024) {
-        fail(`sites/${cat.id}/${slug}/icon.png exceeds 10 KB budget`);
+      if (fs.existsSync(iconPath) && fs.statSync(iconPath).size > 50 * 1024) {
+        fail(`sites/${cat.id}/${slug}/icon.png exceeds 50 KB budget`);
       }
 
       const allowedPreviews = new Set([
@@ -329,8 +329,8 @@ if (catDoc?.categories) {
       for (const pf of previewFiles) {
         if (!allowedPreviews.has(pf)) {
           fail(`sites/${cat.id}/${slug}/${pf}: invalid preview filename (allowed: preview.webp, preview1..5.webp; max 5)`);
-        } else if (fs.statSync(path.join(bundleDir, pf)).size > 250 * 1024) {
-          fail(`sites/${cat.id}/${slug}/${pf} exceeds 250 KB budget`);
+        } else if (fs.statSync(path.join(bundleDir, pf)).size > 500 * 1024) {
+          fail(`sites/${cat.id}/${slug}/${pf} exceeds 500 KB budget`);
         }
       }
       if (previewFiles.includes('preview.webp') && previewFiles.includes('preview1.webp')) {

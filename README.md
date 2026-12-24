@@ -19,6 +19,7 @@
 wibupedia-data/
 ├── about.md                  # /about/
 ├── faq.md                    # /faq/
+├── announcement.json         # Banner Announcement di home
 ├── categories.json           # Kategori, badge & filterTags
 ├── changelog.json            # Log /changelog/ (DONT TOUCH)
 ├── contributors.json         # Daftar kontributor (DONT TOUCH)
@@ -27,8 +28,8 @@ wibupedia-data/
 │       ├── _rank.txt         # (1 slug per baris; baris 1 = rank #1; non-dead wajib, dead/moved opsional)
 │       └── <slug>/           # 1 folder bundle per situs
 │           ├── index.md      # Data detail site
-│           ├── icon.png      # Icon PNG (<= 10 KB)
-│           └── preview.webp  # Screenshot Website WebP 16:9 (Max 5, <= 250 KB/file)
+│           ├── icon.png      # Icon PNG (<= 50 KB)
+│           └── preview.webp  # Screenshot Website WebP 16:9 (Max 5, <= 500 KB/file)
 └── .github/
     ├── ISSUE_TEMPLATE/       
     ├── scripts/              # Validator tanpa dependency (validate.mjs) & auto-changelog

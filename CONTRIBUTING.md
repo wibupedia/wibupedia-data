@@ -13,8 +13,8 @@ Tiap situs disimpan dalam 1 folder di `sites/<category>/<slug>/`:
 | File | Wajib | Aturan |
 | :--- | :---: | :--- |
 | `index.md` | Ya | Frontmatter YAML + bagian Markdown (`## Pros`, `## Cons`, `## Notes`, opsional `## Alert`). |
-| `icon.png` | Tidak | PNG persegi (`24x24` / `32x32` / `64x64`), **<= 10 KB**. Kalau kosong, pake icon default. |
-| `preview.webp` / `preview1..5.webp` | Tidak | Max **5** screenshot WebP 16:9, **<= 250 KB** per file. |
+| `icon.png` | Tidak | PNG persegi (`24x24` / `32x32` / `64x64`), **<= 50 KB**. Kalau kosong, pake icon default. |
+| `preview.webp` / `preview1..5.webp` | Tidak | Max **5** screenshot WebP 16:9, **<= 500 KB** per file. |
 
 ### Referensi Field Frontmatter (`index.md`)
 
@@ -103,7 +103,7 @@ tags: [sub-indo, hard-sub, 1080p, batch, fast-release]
 Hati-hati banyak website clone.
 ```
 
-2. *(Opsional)* Tambahkan `icon.png` (`<= 10 KB`) dan/atau `preview.webp` / `preview1..5.webp` (Max 5 file, `<= 250 KB` per file, rasio 16:9) di folder `sites/<category>/<slug>/`.
+2. *(Opsional)* Tambahkan `icon.png` (`<= 50 KB`) dan/atau `preview.webp` / `preview1..5.webp` (Max 5 file, `<= 500 KB` per file, rasio 16:9) di folder `sites/<category>/<slug>/`.
 3. Masukkan `<slug>` di ranking yg sesuai `sites/<category>/_rank.txt` (1 slug per baris; baris 1 = rank `#1`).
 4. Run `node .github/scripts/validate.mjs` lalu Open PR.
 
@@ -162,6 +162,7 @@ Buat add badge baru, tambahkan key di `badges` pada `categories.json`:
 #### Add / Edit `filterTags`
 - String kebab-case biasa (Contoh `"no-ads"`) otomatis diformat menjadi Title Case (`No Ads`).
 - Objek custom (Contoh `{ "id": "no-mtl", "label": "No MTL" }`) dipakai untuk singkatan/kapitalisasi khusus.
+- Tambah `"multiFilter": true` di object categori kalau pengen bisa multiple select (default `false` = single-select).
 
 #### Add New Kategori
 1. Tambahkan objek kategori di array `categories` pada `categories.json`:
@@ -177,14 +178,29 @@ Buat add badge baru, tambahkan key di `badges` pada `categories.json`:
 | `homepageTier` | `string` | Ya | `"primary"` (Spotlight + 2 kolom di `/`), `"secondary"` (Card 3 kolom di `/`), atau `"tab"` (hanya di navigasi). |
 | `initialLimit` | `number` | Ya | Jumlah item awal di homepage (`13` untuk `primary`, `5` untuk `secondary`, `0` untuk `tab`). |
 | `nsfw` | `boolean` | Tidak | Default `false`. kalau `true`, seluruh kategori disembunyikan. |
+| `multiFilter` | `boolean` | Tidak | Default `false` (1 tag). if `true`, `/<id>/` bisa multiple tags. |
 | `filterTags` | `(string \| { id, label })[]` | Ya | Daftar filter untuk `/<id>/`. |
 
 2. Buat folder `sites/<id>/`, file `_rank.txt`, dan minimal add 1 sites `sites/<id>/<slug>/index.md`.
 
-### 6. Edit `about.md`, `faq.md`, `changelog.json`, dan `contributors.json`
+### 6. Edit `about.md`, `faq.md`, `announcement.json`, `changelog.json`, dan `contributors.json`
 
 - **`about.md`**: Heading `##` dengan paragraf biasa dan daftar `-`. Biarkan bagian `## Disclaimer`.
 - **`faq.md`**: Heading `## Pertanyaan` dalam Bahasa Indonesia, paragraf, daftar `-`, `` `kode` ``, dan link `[text](url)`. Minimal 1 heading `##`.
+- **`announcement.json`** *(opsional)*: Banner di atas search bar homepage.
+  ```json
+  {
+    "enabled": true,
+    "id": "launch-v1",
+    "message": "Tes123.",
+    "tone": "danger",
+    "href": "https://discord.gg/wibupedia",
+    "linkLabel": "Gabung Discord",
+    "expiresAt": "2027-01-31T23:59:59+07:00"
+  }
+  ```
+  - Wajib: `enabled` (`boolean`), `message` (`string` saat `enabled: true`).
+  - Opsional: `id` (auto-hash dari `message|href` kalau kosong — ganti `message`/`id` otomatis munculkan banner lagi ke user), `tone` (`"danger"` merah / `"info"` monochrome), `href` (`https://`, `http://`, atau `/...`), `linkLabel`, `expiresAt` (ISO date/timestamp).
 - **`changelog.json` & `contributors.json`**: **DONT TOUCH**
 
 ---
@@ -203,6 +219,6 @@ Tiap Pull Request ke `main` otomatis menjalankan `.github/workflows/validate-pr.
 - Validitas frontmatter YAML, field wajib, format URL (`http://` / `https://`), enum (`status`, `type`, key `mirrors` `url`/`label`/`archive`, platform `socials`).
 - Uniq slug folder secara global dan validitas target `successorSlug`.
 - Kecocokan folder situs dengan `sites/<category>/_rank.txt` (semua non-dead wajib ada 1 kali; `dead`/`moved` opsional).
-- Ukuran asset: `icon.png` `<= 10 KB` dan `preview.webp` / `preview1..5.webp` (Max 5 file, `<= 250 KB` per file).
+- Ukuran asset: `icon.png` `<= 50 KB` dan `preview.webp` / `preview1..5.webp` (Max 5 file, `<= 500 KB` per file).
 
 ---
