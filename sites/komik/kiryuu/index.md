@@ -15,7 +15,7 @@ status: active
 aliases: [kiryuu id]
 type: unofficial
 badges: [manga, manhwa]
-tags: [manga, manhwa, manhua, scans, scraper]
+tags: [manga, manhwa, scans, scraper]
 ---
 
 ## Pros
