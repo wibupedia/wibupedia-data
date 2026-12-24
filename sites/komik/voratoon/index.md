@@ -3,19 +3,20 @@ name: voratoon
 url: https://voratoon.me/
 urlLabel: Main Link
 mirrors:
-  - label: 14.voratoon.com
-    url: https://14.voratoon.com/
   - label: .co
     url: https://voratoon.co/
+  - label: 14.voratoon.com
+    url: https://14.voratoon.com/
 socials:
   discord: https://discord.gg/xa6K6txywZ
-  facebook: https://facebook.com/voratoon
+  facebook: https://www.facebook.com/voratoonid
 status: active
 aliases: [vora]
 type: unofficial
+badges: [manga, manhwa]
 tags: [manga, manhwa, scans, modern, official-rips, fast-update, manhua, scraper]
 ---
 
 ## Pros
-- Library Massive (10.000+ Judul)
-- Beberapa comic, update setara raw asli (Ofiicial Rip)
+- Library Sangat besar (10.000+ Judul)
+- Ofiicial Rips
