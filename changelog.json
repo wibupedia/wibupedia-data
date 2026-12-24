@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-24T23:12:34+07:00",
+    "action": "rename",
+    "category": "komik",
+    "slug": "ikiru",
+    "prevName": "ikiru.to",
+    "domain": "ikiru.to",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-24T14:19:24+07:00",
     "action": "add",
     "category": "komik",
