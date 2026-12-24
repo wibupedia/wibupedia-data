@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "message": "WibuPedia sedang dalam tahap staging menuju launch domain resmi. Punya saran situs atau nemu link mati?",
+  "message": "Website baru dibuka, Ranking saat ini masih subjektif. Kalau kurang puas sama ranknya - Bisa buat PR/ISSUE di github wibupedia-data.",
   "href": "https://discord.gg/wQSUygFSxR",
-  "linkLabel": "Gabung Discord"
+  "linkLabel": "Ayo Gabung Discord"
 }
