@@ -1,5 +1,169 @@
 [
   {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "ainzscans",
+    "rank": 7,
+    "domain": "ainzscans.net",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "ikiru",
+    "rank": 5,
+    "domain": "ikiru.to",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "kiryuu",
+    "prevRank": 8,
+    "newRank": 2,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "domain",
+    "category": "komik",
+    "slug": "kiryuu",
+    "prevDomain": "kiryuu.id",
+    "newDomain": "kiryuu.io",
+    "mirrors": "+3",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "update",
+    "category": "komik",
+    "slug": "kiryuu",
+    "pros": "+1/-1",
+    "cons": "+0/-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "rank",
+    "category": "komik",
+    "slug": "komiku",
+    "prevRank": 4,
+    "newRank": 3,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "domain",
+    "category": "komik",
+    "slug": "komiku",
+    "prevDomain": "komiku.id",
+    "newDomain": "komiku.org",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "update",
+    "category": "komik",
+    "slug": "komiku",
+    "pros": "+1/-1",
+    "cons": "+1/-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "luvyaa",
+    "rank": 4,
+    "domain": "luvyaa.si",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "rename",
+    "category": "komik",
+    "slug": "shinigami",
+    "prevName": "Shinigami ID",
+    "domain": "shinigami.to",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "domain",
+    "category": "komik",
+    "slug": "shinigami",
+    "prevDomain": "shinigami.ae",
+    "newDomain": "shinigami.to",
+    "mirrors": "+1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "update",
+    "category": "komik",
+    "slug": "shinigami",
+    "pros": "+1/-1",
+    "cons": "+0/-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "soulscans",
+    "rank": 9,
+    "domain": "soulscans.my.id",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "update",
+    "category": "komik",
+    "slug": "voratoon",
+    "pros": "+1/-1",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "westmanga",
+    "rank": 8,
+    "domain": "westmanga.site",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "remove",
+    "category": "komik",
+    "slug": "hatsu",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "remove",
+    "category": "komik",
+    "slug": "mangadex",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "remove",
+    "category": "komik",
+    "slug": "mangaplus",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-24T14:19:24+07:00",
+    "action": "remove",
+    "category": "komik",
+    "slug": "webtoon-id",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-23T22:23:37+07:00",
     "action": "rank",
     "category": "komik",
