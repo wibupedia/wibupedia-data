@@ -1,5 +1,5 @@
 ---
-name: ikiru.to
+name: Ikiru
 url: https://ikiru.to/
 urlLabel: Main Link
 mirrors:
