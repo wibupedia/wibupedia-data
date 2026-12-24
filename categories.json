@@ -8,6 +8,7 @@
     "anime": { "label": "ANIME" },
     "manga": { "label": "MANGA" },
     "manhwa": { "label": "MANHWA" },
+    "manhua": { "label": "MANHUA" },
     "donghua": { "label": "DONGHUA" },
     "ln": { "label": "LN" },
     "vn": { "label": "VN" },
