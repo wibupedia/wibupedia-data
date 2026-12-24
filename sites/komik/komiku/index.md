@@ -6,7 +6,7 @@ status: active
 aliases: [komik ku]
 type: unofficial
 badges: [manga, manhwa]
-tags: [manga, manhwa, manhua, fast-update, scraper, scans]
+tags: [manga, manhwa, fast-update, scraper, scans]
 ---
 
 ## Pros
