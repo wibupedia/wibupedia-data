@@ -10,7 +10,7 @@ socials:
 status: active
 type: unofficial
 badges: [manhwa, slop]
-tags: [manga, manhwa, manhua, scans, modern, scraper]
+tags: [manga, manhwa, scans, modern, scraper]
 ---
 
 ## Pros
