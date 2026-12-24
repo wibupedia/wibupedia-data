@@ -15,6 +15,7 @@ tags: [manga, manhwa, manhua, scans, modern, scraper]
 
 ## Pros
 - Library Besar (9800+ Judul)
+- Fokus projectnya manhwa
 
 ## Cons
 - Sidebar gabisa di tutup

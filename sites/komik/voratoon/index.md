@@ -20,3 +20,4 @@ tags: [manga, manhwa, scans, modern, official-rips, fast-update, manhua, scraper
 ## Pros
 - Library Sangat besar (10.000+ Judul)
 - Ofiicial Rips
+- Fokus projectnya manga/manhwa

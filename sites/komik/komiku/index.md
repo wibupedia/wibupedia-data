@@ -13,6 +13,7 @@ tags: [manga, manhwa, manhua, fast-update, scraper, scans]
 - Library Besar (8200+ Judul)
 - Domain jarang ganti
 - Hampir gada iklan
+- Fokus projectnya manga/manhwa
 
 ## Cons
 - Beberapa kualitas gambar turun

@@ -20,3 +20,4 @@ tags: [manga, manhwa, manhua, scans, scraper]
 
 ## Pros
 - Library Besar (9700+ Judul)
+- Fokus projectnya manga/manhwa
