@@ -1,17 +1,22 @@
 ---
 name: Kiryuu
-url: https://kiryuu.id/
-urlLabel: kiryuu.id
+url: https://kiryuu.io/
+urlLabel: Main Link
+mirrors:
+  - label: v8.kiryuu.to
+    url: https://v8.kiryuu.to/
+  - label: Main Link New Website
+    url: https://hatsu.id/
+  - label: new.hatsu.to
+    url: https://new.hatsu.to/
+socials:
+  discord: https://dsc.gg/kiryuuid
 status: active
 aliases: [kiryuu id]
 type: unofficial
-tags: [manga, manhwa, manhua, fast-update, scans]
+badges: [manga, manhwa]
+tags: [manga, manhwa, manhua, scans, scraper]
 ---
 
 ## Pros
-- Koleksi manhwa, manga, dan manhua Bahasa Indonesia sangat luas
-- Update harian konsisten dengan banyak judul populer
-
-## Cons
-- Iklan banner cukup ramai di halaman baca
-- Beberapa gambar chapter lama terkadang lambat dimuat
+- Library Besar (9700+ Judul)
