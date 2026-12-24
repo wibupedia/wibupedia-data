@@ -1,7 +1,7 @@
 ---
 name: Westmanga
 url: https://westmanga.site/
-urlLabel: westmanga.site
+urlLabel: Main Link
 mirrors:
   - label: v1.westmanga.my
     url: https://v1.westmanga.my/
