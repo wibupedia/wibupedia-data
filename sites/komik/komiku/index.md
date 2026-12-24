@@ -1,17 +1,18 @@
 ---
 name: Komiku
-url: https://komiku.id/
-urlLabel: komiku.id
+url: https://komiku.org/
+urlLabel: komiku.org
 status: active
-aliases: [komiku id]
+aliases: [komik ku]
 type: unofficial
-tags: [manga, manhwa, manhua, fast-update, scans]
+badges: [manga, manhwa]
+tags: [manga, manhwa, manhua, fast-update, scraper, scans]
 ---
 
 ## Pros
-- Halaman ringan dan cepat dibuka meski koneksi terbatas
-- Koleksi manga populer Bahasa Indonesia cukup lengkap
+- Library Besar (8200+ Judul)
+- Domain jarang ganti
+- Hampir gada iklan
 
 ## Cons
-- Kualitas gambar pada sebagian chapter dikompresi cukup tinggi
-- Terdapat iklan banner di sela-sela chapter
+- Beberapa kualitas gambar turun
