@@ -10,7 +10,7 @@ WibuPedia adalah Website indeks/direkroti yang dikelola community untuk berbagai
 
 ## Contribution
 
-Nemu domain mati, mirror baru, atau situs bagus yang belum ada di daftar? Bisa kirim laporan atau Buka PR di repo `wibupedia-data` GitHub, atau kalau bingung bisa lapor di Discord server. Urutan ranking murni berdasarkan kenyamanan, kestabilan, dan kualitas situs.
+Nemu domain mati, mirror baru, atau situs bagus yang belum ada di daftar? Bisa kirim laporan atau Buka PR di repo [wibupedia-data](https://github.com/wibupedia/wibupedia-data) GitHub, atau kalau bingung bisa lapor di Discord server. Urutan ranking murni berdasarkan kenyamanan, kestabilan, dan kualitas situs.
 
 ## Credits
 

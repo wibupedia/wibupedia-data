@@ -20,7 +20,7 @@ Beberapa situs di Indonesia kena blokir ISP (Internet Positif / DNS Nawala) atau
 ## Bagaimana cara laporkan link mati, mirror baru, atau add situs baru?
 
 - Klik tombol ikon bendera (`Report`) di halaman detail situs mana pun untuk buka form GitHub Issue.
-- Jika ingin edit langsung bisa buka PR `wibupedia-data` dan baca file CONTRIBUTING.md.
+- Jika ingin edit langsung bisa buka PR di [wibupedia-data](https://github.com/wibupedia/wibupedia-data) dan baca file CONTRIBUTING.md.
 
 ## Kenapa pake domain .my.id
 
