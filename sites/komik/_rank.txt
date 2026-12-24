@@ -2,3 +2,4 @@ voratoon
 komiku
 shinigami
 kiryuu
+ikiru
