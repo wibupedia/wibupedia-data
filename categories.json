@@ -84,24 +84,6 @@
       ]
     },
     {
-      "id": "novel",
-      "name": "Light Novel",
-      "shortName": "Novel",
-      "iconPath": "M17,4V10L15,8L13,10V4H9V20H19V4H17M3,7V5H5V4C5,2.89 5.9,2 7,2H19C20.05,2 21,2.95 21,4V20C21,21.05 20.05,22 19,22H7C5.95,22 5,21.05 5,20V19H3V17H5V13H3V11H5V7H3M7,19H5V20H7V19M7,13H5V17H7V13M7,7H5V11H7V7Z",
-      "description": "Daftar situs baca light novel dan web novel terjemahan Bahasa Indonesia.",
-      "kind": "directory",
-      "homepageTier": "secondary",
-      "initialLimit": 5,
-      "nsfw": false,
-      "filterTags": [
-        "fast-update",
-        { "id": "no-mtl", "label": "No MTL" },
-        { "id": "epub-pdf", "label": "EPUB/PDF" },
-        "legal",
-        "no-ads"
-      ]
-    },
-    {
       "id": "apps",
       "name": "Apps",
       "shortName": "Apps",

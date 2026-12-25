@@ -50,3 +50,6 @@ node .github/scripts/validate.mjs
 
 - **Add/Edit sites, mirror, update ranking?** Baca **[CONTRIBUTING.md](./CONTRIBUTING.md)**
 - **Lapor link rusak, usul situs baru, fitur, atau bug tanpa PR?** Buka **[GitHub Issues](https://github.com/wibupedia/wibupedia-data/issues/new/choose)** atau kalau pusing bisa join **[Discord](https://discord.gg/wQSUygFSxR)**
+
+> [!NOTE]
+> Categori **Light Novel** sementara dihapus karena kurang paham soal website-website Light Novel. Kalau ada yang paham dan mau add back sama daftar sitenya, silakan buka PR 👍
