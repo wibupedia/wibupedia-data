@@ -1,3 +1,0 @@
-myanimelist
-anilist
-vndb
