@@ -19,6 +19,7 @@ body:
         - Apps
         - Database
         - Community
+        - Doujin
     validations:
       required: true
 
