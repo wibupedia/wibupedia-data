@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "rename",
+    "category": "anime",
+    "slug": "kuronime",
+    "prevName": "kuronime.sbs",
+    "domain": "kuronime.sbs",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "apps",
+    "slug": "aniyomi",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "apps",
+    "slug": "kotatsu",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "apps",
+    "slug": "mihon",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "community",
+    "slug": "kaskus-amh",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "community",
+    "slug": "reddit-anime",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "database",
+    "slug": "anilist",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "database",
+    "slug": "myanimelist",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "database",
+    "slug": "vndb",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "donghua",
+    "slug": "anichin",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "donghua",
+    "slug": "donghub",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "donghua",
+    "slug": "wetv-id",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "novel",
+    "slug": "baka-tsuki",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "novel",
+    "slug": "meionovel",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T00:19:42+07:00",
+    "action": "remove",
+    "category": "novel",
+    "slug": "sakuranovel",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-25T18:52:23+07:00",
     "action": "add",
     "category": "komik",
