@@ -187,7 +187,7 @@ Buat add badge baru, tambahkan key di `badges` pada `categories.json`:
 
 - **`about.md`**: Heading `##` dengan paragraf biasa dan daftar `-`. Biarkan bagian `## Disclaimer`.
 - **`faq.md`**: Heading `## Pertanyaan` dalam Bahasa Indonesia, paragraf, daftar `-`, `` `kode` ``, dan link `[text](url)`. Minimal 1 heading `##`.
-- **`announcement.json`** *(opsional)*: Banner di atas search bar homepage.
+- **`announcement.json`**: Banner di atas search bar homepage.
 
   ```json
   {
