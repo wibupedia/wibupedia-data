@@ -16,4 +16,3 @@ tags: [manhwa, scraper]
 
 ## Cons
 - Iklan Pop-up
-- Scraper only, bukan scans
