@@ -8,7 +8,7 @@
   <strong>Indonesian Otaku Website Index Data.</strong>
 </p>
 
-[![Website](https://img.shields.io/badge/-Website-2c2f33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wibupedia.my.id/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wQSUygFSxR)
+[![Website](https://img.shields.io/badge/-Website-2c2f33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wibupedia.my.id/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/ZGzbPR3rHg)
 
 </div>
 
