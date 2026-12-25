@@ -11,7 +11,7 @@ status: active
 aliases: [dewa kematian]
 type: unofficial
 badges: [manhua, manhwa]
-tags: [manhwa, fast-update, scans, modern, official-rips, scraper]
+tags: [manhwa, fast-update, scans, modern, official-rips]
 ---
 
 ## Pros

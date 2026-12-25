@@ -9,8 +9,8 @@ socials:
   discord: https://discord.gg/9EKJEwQE6C
 status: active
 type: unofficial
-badges: [manhua, manhwa]
-tags: [manhua, scans, scraper]
+badges: [manhua]
+tags: [manhua, scans]
 ---
 
 ## Pros

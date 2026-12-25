@@ -12,7 +12,7 @@ socials:
 status: active
 type: unofficial
 badges: [manga]
-tags: [manga, scans, scraper]
+tags: [manga, scans]
 ---
 
 ## Pros

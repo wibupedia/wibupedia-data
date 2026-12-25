@@ -9,8 +9,8 @@ socials:
   discord: https://discord.gg/KPM63AaRzA
 status: active
 type: unofficial
-badges: [manhwa, slop]
-tags: [manga, manhwa, scans, modern, scraper]
+badges: [manhwa]
+tags: [manhwa, scans, modern]
 ---
 
 ## Pros
