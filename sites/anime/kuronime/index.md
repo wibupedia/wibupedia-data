@@ -1,5 +1,5 @@
 ---
-name: kuronime.sbs
+name: kuronime
 url: https://kuronime.sbs/
 urlLabel: kuronime.sbs
 status: active
