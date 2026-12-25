@@ -48,3 +48,19 @@ jobs:
           else
             echo "CF_DEPLOY_HOOK secret not set; skipping deploy hook."
           fi
+      - name: Notify Discord Webhook
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          if [ -z "$DISCORD_WEBHOOK_URL" ]; then
+            echo "DISCORD_WEBHOOK_URL secret not set; skipping Discord notification."
+            exit 0
+          fi
+          if [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+            node .github/scripts/notify-discord.mjs --base "$BEFORE_SHA" --head "$AFTER_SHA"
+          else
+            node .github/scripts/notify-discord.mjs --base HEAD~1 --head "$AFTER_SHA"
+          fi
