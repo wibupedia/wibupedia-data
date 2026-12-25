@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-25T18:52:23+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "apkomik",
+    "rank": 14,
+    "domain": "apkomik.com",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-25T18:52:23+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "bacakomik",
+    "rank": 10,
+    "domain": "bacakomik.cx",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-25T18:52:23+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "cgbum",
+    "rank": 11,
+    "domain": "cgbum.com",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-25T18:52:23+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "cosmictoon",
+    "rank": 12,
+    "domain": "cosmictoon.to",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-25T18:52:23+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "holotoon",
+    "rank": 13,
+    "domain": "holodek.run",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-24T23:12:34+07:00",
     "action": "rename",
     "category": "komik",
