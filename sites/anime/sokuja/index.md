@@ -11,6 +11,7 @@ socials:
   youtube: https://www.youtube.com/@sokuja2188/featured
 status: active
 type: unofficial
+badges: [slop]
 tags: [self-host, hard-sub, modern]
 ---
 
