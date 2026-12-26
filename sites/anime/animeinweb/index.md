@@ -4,14 +4,14 @@ url: https://animeinweb.com/
 urlLabel: animeinweb.com
 status: active
 type: unofficial
-tags: [self-host, hard-sub, modern]
+tags: [self-host, hard-sub, modern, scraper]
 ---
 
 ## Pros
 - Library Besar
 - Self host
 - Stream sangat lancar
-- Resolusi lengkap 360p - 1080p walaupun anime lama
+- Resolusi kebanyakan lengkap 360p - 1080p
 
 ## Cons
 - Setiap buka episode ada iklan
