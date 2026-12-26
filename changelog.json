@@ -1,5 +1,283 @@
 [
   {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anibatch",
+    "prevRank": 6,
+    "newRank": 7,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "animasu",
+    "prevRank": 5,
+    "newRank": 6,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "animekompi",
+    "prevRank": 16,
+    "newRank": 17,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "animeplay",
+    "prevRank": 17,
+    "newRank": 18,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anisail",
+    "prevRank": 18,
+    "newRank": 19,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anitoki",
+    "prevRank": 19,
+    "newRank": 20,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "anoboy",
+    "prevRank": 15,
+    "newRank": 16,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "bstation",
+    "prevRank": 10,
+    "newRank": 11,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "crunchyroll",
+    "prevRank": 4,
+    "newRank": 5,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "doronime",
+    "prevRank": 12,
+    "newRank": 13,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kuramanime",
+    "prevRank": 3,
+    "newRank": 4,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kuronime",
+    "prevRank": 2,
+    "newRank": 3,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "update",
+    "category": "anime",
+    "slug": "kuronime",
+    "cons": "+1/-0",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "kusonime",
+    "prevRank": 14,
+    "newRank": 15,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "museindonesia",
+    "prevRank": 11,
+    "newRank": 12,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "nekopoi",
+    "prevRank": 20,
+    "newRank": 21,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "nimegami",
+    "prevRank": 8,
+    "newRank": 9,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "nimestation",
+    "prevRank": 21,
+    "newRank": 22,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "nontonanimeid",
+    "prevRank": 22,
+    "newRank": 23,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "oploverz",
+    "prevRank": 13,
+    "newRank": 14,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "otakudesu",
+    "prevRank": 7,
+    "newRank": 8,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "samehadaku",
+    "prevRank": 9,
+    "newRank": 10,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "add",
+    "category": "anime",
+    "slug": "sankanime",
+    "rank": 2,
+    "domain": "sankanime.web.id",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "sokuja",
+    "prevRank": 23,
+    "newRank": 24,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "winbu",
+    "prevRank": 24,
+    "newRank": 25,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "rank",
+    "category": "anime",
+    "slug": "ylnime",
+    "prevRank": 25,
+    "newRank": 26,
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "add",
+    "category": "apps",
+    "slug": "mihon",
+    "rank": 1,
+    "domain": "github.com",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "add",
+    "category": "donghua",
+    "slug": "anichin",
+    "rank": 1,
+    "domain": "anichin.care",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "add",
+    "category": "donghua",
+    "slug": "donghive",
+    "rank": 2,
+    "domain": "donghive.vip",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "add",
+    "category": "donghua",
+    "slug": "donghuaworld",
+    "rank": 4,
+    "domain": "donghuaworld.com",
+    "author": "bubz727"
+  },
+  {
+    "date": "2026-12-26T19:51:15+07:00",
+    "action": "add",
+    "category": "donghua",
+    "slug": "kopidong",
+    "rank": 3,
+    "domain": "kopidong.com",
+    "author": "bubz727"
+  },
+  {
     "date": "2026-12-26T00:19:42+07:00",
     "action": "rename",
     "category": "anime",
