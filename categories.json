@@ -80,7 +80,8 @@
         "self-host",
         "soft-sub",
         "hard-sub",
-        "no-ads"
+        "no-ads",
+        "scraper"
       ]
     },
     {
