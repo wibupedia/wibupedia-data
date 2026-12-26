@@ -5,7 +5,7 @@ urlLabel: nimegami.id
 status: active
 aliases: [nimegami id]
 type: unofficial
-tags: [hard-sub, no-ads, modern]
+tags: [hard-sub, no-ads, modern, scraper]
 ---
 
 ## Pros
