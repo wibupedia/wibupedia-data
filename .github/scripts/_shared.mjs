@@ -205,7 +205,9 @@ export function findMovedSlugs(prevOrder, nextOrder) {
 
 export function resolveSiteMeta({ action, category, slug, head, headSha = null, cliAuthor = null, eventAuthors, cwd = process.cwd() }) {
   const relPath = action === 'move' ? `sites/${category}/_rank.txt` : `sites/${category}/${slug}`;
-  const out = gitSafe(['log', '-1', '--format=%H|%ae|%s', head, '--', relPath], cwd);
+  const out =
+    gitSafe(['log', '-1', '--no-merges', '--format=%H|%ae|%s', head, '--', relPath], cwd) ||
+    gitSafe(['log', '-1', '--format=%H|%ae|%s', head, '--', relPath], cwd);
   let sha = headSha;
   let author = cliAuthor || null;
   let subject = null;
