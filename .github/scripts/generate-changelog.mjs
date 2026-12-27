@@ -99,9 +99,17 @@ function parseBullets(body, heading) {
     .filter(Boolean);
 }
 
+const GIT_FORGES = new Set(['github.com', 'gitlab.com', 'codeberg.org']);
+
 function extractDomain(url) {
   try {
-    return new URL(url).hostname.replace(/^www\./, '');
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\./, '');
+    if (GIT_FORGES.has(host)) {
+      const parts = u.pathname.split('/').filter(Boolean);
+      if (parts.length >= 2) return `${host}/${parts[0]}/${parts[1]}`;
+    }
+    return host;
   } catch {
     return '';
   }
