@@ -490,23 +490,24 @@ if (!gitSafe(['rev-parse', '--verify', base])) {
 }
 
 const commitDate = gitSafe(['show', '-s', '--format=%cI', head]) || new Date().toISOString();
+const headSha = (gitSafe(['rev-parse', '--short=7', head]) || '').trim() || null;
 const eventAuthors = loadEventAuthors();
 
-function resolveAuthor(entry) {
-  if (cliAuthor) return cliAuthor;
+function resolveCommitMeta(entry) {
   const relPath =
     entry.action === 'move'
       ? `sites/${entry.category}/_rank.txt`
       : `sites/${entry.category}/${entry.slug}`;
   const out = gitSafe(['log', '-1', '--format=%H|%ae', head, '--', relPath]);
+  let sha = headSha;
+  let author = cliAuthor || null;
   if (out) {
-    const [sha, email] = out.split('|');
-    const fromEvent = eventAuthors.bySha.get(sha);
-    if (fromEvent) return fromEvent;
-    const fromEmail = ghUserFromEmail(email);
-    if (fromEmail) return fromEmail;
+    const [fullSha, email] = out.split('|');
+    if (fullSha) sha = fullSha.slice(0, 7);
+    if (!author) author = eventAuthors.bySha.get(fullSha) || ghUserFromEmail(email);
   }
-  return eventAuthors.fallback;
+  if (!author) author = eventAuthors.fallback;
+  return { author, commit: sha };
 }
 
 const generated = diffSnapshots(loadSnapshot(base), loadSnapshot(head), commitDate);
@@ -556,8 +557,9 @@ if (!generated.length) {
 }
 
 for (const entry of generated) {
-  const author = resolveAuthor(entry);
+  const { author, commit } = resolveCommitMeta(entry);
   if (author) entry.author = author;
+  if (commit) entry.commit = commit;
 }
 
 if (dryRun) {
