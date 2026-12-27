@@ -317,7 +317,7 @@ function diffSnapshots(prevSnap, nextSnap, commitDate) {
     }
 
     if (prev.name !== next.name) {
-      generated.push({ date: commitDate, action: 'rename', category: next.category, slug, prevName: prev.name, domain: next.domain });
+      generated.push({ date: commitDate, action: 'rename', category: next.category, slug, prevName: prev.name, newName: next.name, domain: next.domain });
     }
 
     if (prev.domain !== next.domain) {
