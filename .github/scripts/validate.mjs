@@ -176,6 +176,9 @@ if (catDoc) {
       if (!cat.name || !cat.shortName || !cat.iconPath || !cat.description) {
         fail(`categories.json: "${cat.id}" missing required fields (name/shortName/iconPath/description)`);
       }
+      if (cat.multiFilter !== undefined && typeof cat.multiFilter !== 'boolean') {
+        fail(`categories.json: "${cat.id}" multiFilter must be boolean`);
+      }
       if (!Array.isArray(cat.filterTags)) {
         fail(`categories.json: "${cat.id}" filterTags must be an array`);
       } else {
@@ -195,6 +198,25 @@ if (!fs.existsSync(path.join(root, 'faq.md'))) {
 } else {
   const faqRaw = fs.readFileSync(path.join(root, 'faq.md'), 'utf8');
   if (!/^##\s+.+/m.test(faqRaw)) fail('faq.md: must contain at least one ## question heading');
+}
+const annPath = path.join(root, 'announcement.json');
+if (fs.existsSync(annPath)) {
+  const ann = readJson('announcement.json');
+  if (ann) {
+    if (typeof ann.enabled !== 'boolean') fail('announcement.json: enabled must be boolean');
+    if (ann.enabled && (typeof ann.message !== 'string' || !ann.message.trim())) {
+      fail('announcement.json: message must be a non-empty string when enabled');
+    }
+    if (ann.tone !== undefined && ann.tone !== 'info' && ann.tone !== 'danger') {
+      fail(`announcement.json: invalid tone "${ann.tone}" (allowed: info, danger)`);
+    }
+    if (ann.href && (typeof ann.href !== 'string' || !/^(?:https?:\/\/|\/)/.test(ann.href.trim()))) {
+      fail('announcement.json: href must start with https://, http://, or /');
+    }
+    if (ann.expiresAt && Number.isNaN(Date.parse(ann.expiresAt))) {
+      fail(`announcement.json: invalid expiresAt "${ann.expiresAt}"`);
+    }
+  }
 }
 const changelog = readJson('changelog.json');
 if (changelog && !Array.isArray(changelog)) fail('changelog.json: root must be an array');

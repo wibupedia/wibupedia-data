@@ -7,6 +7,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: on-merge-main
+  cancel-in-progress: false
+
 jobs:
   publish:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
@@ -20,16 +24,20 @@ jobs:
           node-version: "22"
       - name: Validate data
         run: node .github/scripts/validate.mjs
-      - name: Generate changelog from git diff
+      - name: Resolve diff range
+        id: range
         env:
           BEFORE_SHA: ${{ github.event.before }}
           AFTER_SHA: ${{ github.sha }}
         run: |
           if [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
-            node .github/scripts/generate-changelog.mjs --base "$BEFORE_SHA" --head "$AFTER_SHA"
+            echo "base=$BEFORE_SHA" >> "$GITHUB_OUTPUT"
           else
-            node .github/scripts/generate-changelog.mjs --base HEAD~1 --head "$AFTER_SHA"
+            echo "base=${AFTER_SHA}~1" >> "$GITHUB_OUTPUT"
           fi
+          echo "head=$AFTER_SHA" >> "$GITHUB_OUTPUT"
+      - name: Generate changelog from git diff
+        run: node .github/scripts/generate-changelog.mjs --base "${{ steps.range.outputs.base }}" --head "${{ steps.range.outputs.head }}"
       - name: Commit updated changelog.json & contributors.json
         run: |
           if [ -n "$(git status --porcelain changelog.json contributors.json)" ]; then
@@ -52,15 +60,9 @@ jobs:
         continue-on-error: true
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          BEFORE_SHA: ${{ github.event.before }}
-          AFTER_SHA: ${{ github.sha }}
         run: |
           if [ -z "$DISCORD_WEBHOOK_URL" ]; then
             echo "DISCORD_WEBHOOK_URL secret not set; skipping Discord notification."
             exit 0
           fi
-          if [ -n "$BEFORE_SHA" ] && [ "$BEFORE_SHA" != "0000000000000000000000000000000000000000" ] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
-            node .github/scripts/notify-discord.mjs --base "$BEFORE_SHA" --head "$AFTER_SHA"
-          else
-            node .github/scripts/notify-discord.mjs --base HEAD~1 --head "$AFTER_SHA"
-          fi
+          node .github/scripts/notify-discord.mjs --base "${{ steps.range.outputs.base }}" --head "${{ steps.range.outputs.head }}"
