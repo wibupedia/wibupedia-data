@@ -56,15 +56,7 @@ Tiap situs disimpan dalam 1 folder di `sites/<category>/<slug>/`:
 #### Patokan Ukuran Library (`Pros` / `Cons`)
 
 Format: `- Library <Skala> (<jumlah>+ Judul)` (Contoh: `- Library Medium (1000+ Judul)`).
-
-| Skala | Anime | Komik | Bagian |
-| :--- | :--- | :--- | :--- |
-| Sangat kecil | 1–99 | 1–499 | `## Cons` |
-| Kecil | 100–499 | 500–1.499 | `## Cons` |
-| Medium | 500–1.999 | 1.500–4.999 | `## Pros` |
-| Besar | 2.000–4.999 | 5.000–9.999 | `## Pros` |
-| Sangat besar | 5.000–9.999 | 10.000–19.999 | `## Pros` |
-| Massive | 10.000+ | 20.000+ | `## Pros` |
+Patokan skala & jumlah judul baca langsung di [faq.md](./faq.md) (`Sangat kecil` & `Kecil` → `## Cons`, `Medium` ke atas → `## Pros`).
 
 ---
 
@@ -142,10 +134,6 @@ alert: Web AWSubs berhenti beroperasi sejak 2021. Domain lain yg mengatasnamakan
 ### 5. Add Badge, Filter Tag / Kategori Baru (`categories.json`)
 
 #### Add Badge
-Badge yang ada saat ini `categories.json`:
-- `positive` (hijau): `new` (`NEW`), `legal` (`LEGAL`)
-- `danger` (merah): `hentai` (`HENTAI`), `slop` (`UI SLOP`)
-- `neutral` (abu-abu): `anime`, `manga`, `manhwa`, `donghua`, `ln`, `vn`, `fansub`, `app`
 
 Buat add badge baru, tambahkan key di `badges` pada `categories.json`:
 ```json
@@ -169,14 +157,14 @@ Buat add badge baru, tambahkan key di `badges` pada `categories.json`:
 
 | Field | Tipe | Wajib | Aturan |
 | :--- | :--- | :---: | :--- |
-| `id` | `string` | Ya | Slug kebab-case. Tidak boleh tabrakan dengan rute reserved: `s`, `graveyard`, `changelog`, `stats`, `faq`, `about`, `data`, `static`, `api`. |
+| `id` | `string` | Ya | Slug kebab-case. Gaboleh tabrakan rute reserved. |
 | `name` | `string` | Ya | Nama lengkap kategori. |
 | `shortName` | `string` | Ya | Label singkat buat tab navigasi & dropdown search. |
 | `iconPath` | `string` | Ya | Raw SVG `d="..."` (`viewBox="0 0 24 24"`). |
 | `description` | `string` | Ya | Deskripsi kategori buat SEO. |
 | `kind` | `string` | Tidak | `"directory"` (default). |
 | `homepageTier` | `string` | Ya | `"primary"` (Spotlight + 2 kolom di `/`), `"secondary"` (Card 3 kolom di `/`), atau `"tab"` (hanya di navigasi). |
-| `initialLimit` | `number` | Ya | Jumlah item awal di homepage (`13` untuk `primary`, `5` untuk `secondary`, `0` untuk `tab`). |
+| `initialLimit` | `number` | Ya | Jumlah item awal di homepage. |
 | `nsfw` | `boolean` | Tidak | Default `false`. kalau `true`, seluruh kategori disembunyikan. |
 | `multiFilter` | `boolean` | Tidak | Default `false` (1 tag). if `true`, `/<id>/` bisa multiple tags. |
 | `filterTags` | `(string \| { id, label })[]` | Ya | Daftar filter untuk `/<id>/`. |
