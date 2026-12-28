@@ -12,7 +12,6 @@ socials:
   telegram: https://t.me/Luvyaa_id
 status: active
 type: unofficial
-badges: [manhwa]
 tags: [manhwa, scans, scraper]
 ---
 

@@ -9,7 +9,6 @@ socials:
   discord: https://discord.gg/9EKJEwQE6C
 status: active
 type: unofficial
-badges: [manhua]
 tags: [manhua, scans]
 ---
 

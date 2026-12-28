@@ -10,7 +10,6 @@ socials:
 status: active
 aliases: [dewa kematian]
 type: unofficial
-badges: [manhua, manhwa]
 tags: [manhwa, fast-update, scans, modern, official-rips]
 ---
 

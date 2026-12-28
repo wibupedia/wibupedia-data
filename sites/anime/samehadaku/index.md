@@ -10,7 +10,6 @@ socials:
 status: active
 aliases: [sameha, samehadaku tv]
 type: unofficial
-badges: [fansub]
 tags: [hard-sub, fansub, fast-release]
 ---
 

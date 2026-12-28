@@ -5,7 +5,6 @@ urlLabel: doronime.id
 status: active
 aliases: [doronime id]
 type: unofficial
-badges: [fansub]
 tags: [hard-sub, fansub, download-only]
 ---
 

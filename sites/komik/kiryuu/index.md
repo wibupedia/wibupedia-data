@@ -14,7 +14,6 @@ socials:
 status: active
 aliases: [kiryuu id]
 type: unofficial
-badges: [manga]
 tags: [manga, manhwa, scans]
 ---
 

@@ -8,7 +8,6 @@ mirrors:
 status: active
 aliases: [anoboy id]
 type: unofficial
-badges: [fansub]
 tags: [hard-sub, fansub, not-recomen]
 ---
 

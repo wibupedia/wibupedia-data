@@ -6,7 +6,6 @@ socials:
   discord: https://discord.gg/NJrWxb6JwX
 status: active
 type: unofficial
-badges: [fansub]
 tags: [hard-sub]
 ---
 

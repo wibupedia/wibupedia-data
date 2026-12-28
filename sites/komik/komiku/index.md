@@ -5,7 +5,6 @@ urlLabel: komiku.org
 status: active
 aliases: [komik ku]
 type: unofficial
-badges: [manga]
 tags: [manga, fast-update, scans]
 ---
 

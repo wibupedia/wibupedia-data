@@ -5,7 +5,6 @@ urlLabel: kuronime.sbs
 status: active
 aliases: [kucing hitam]
 type: unofficial
-badges: [fansub]
 tags: [self-host, hard-sub, modern, fansub]
 ---
 

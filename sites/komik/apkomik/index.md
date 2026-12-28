@@ -7,7 +7,6 @@ mirrors:
     url: https://01.apkomik.com/
 status: active
 type: unofficial
-badges: [manhua]
 tags: [scans, manhua]
 ---
 

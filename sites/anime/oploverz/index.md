@@ -12,7 +12,6 @@ socials:
 status: active
 aliases: [oploverz id, op loverz]
 type: unofficial
-badges: [fansub]
 tags: [hard-sub, modern, fast-release]
 ---
 

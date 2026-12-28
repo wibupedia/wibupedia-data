@@ -9,7 +9,6 @@ socials:
   discord: https://discord.gg/68TTD2MCZ2
 status: active
 type: unofficial
-badges: [manhwa]
 tags: [manhwa, scans]
 ---
 

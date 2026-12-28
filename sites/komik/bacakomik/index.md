@@ -4,7 +4,6 @@ url: https://bacakomik.cx/
 urlLabel: bacakomik.cx
 status: active
 type: unofficial
-badges: [manga]
 tags: [manga, scraper]
 ---
 

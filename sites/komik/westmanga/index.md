@@ -11,7 +11,6 @@ socials:
   discord: https://share.google/OBss52sXILNTTox8E
 status: active
 type: unofficial
-badges: [manga]
 tags: [manga, scans]
 ---
 

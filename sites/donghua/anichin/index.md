@@ -10,7 +10,6 @@ socials:
   facebook: https://www.facebook.com/AnichinDonghuaID/
 status: active
 type: unofficial
-badges: [fansub]
 tags: [hard-sub]
 ---
 

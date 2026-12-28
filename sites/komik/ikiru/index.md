@@ -9,7 +9,6 @@ socials:
   discord: https://discord.gg/KPM63AaRzA
 status: active
 type: unofficial
-badges: [manhwa]
 tags: [manhwa, scans, modern]
 ---
 

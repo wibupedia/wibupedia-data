@@ -6,7 +6,6 @@ socials:
   telegram: https://t.me/cgbumcom
 status: active
 type: unofficial
-badges: [manhwa]
 tags: [manhwa, scans]
 ---
 
