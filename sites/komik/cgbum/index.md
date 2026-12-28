@@ -7,12 +7,13 @@ socials:
 status: active
 type: unofficial
 badges: [manhwa]
-tags: [manhwa, scraper]
+tags: [manhwa, scans]
 ---
 
 ## Pros
 - Library Medium (4900+ Judul)
 - Hampir bersih gada iklan
+- Fokus projectnya manhwa
 
 ## Cons
 - Iklan Pop-up
