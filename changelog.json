@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "date": "2026-12-28T08:43:29+07:00",
+    "action": "tags",
+    "category": "anime",
+    "slug": "oploverz",
+    "removed": [
+      "fansub"
+    ],
+    "author": "bubz727",
+    "commit": "b0ca0ce"
+  },
+  {
+    "date": "2026-12-28T08:43:29+07:00",
+    "action": "tags",
+    "category": "donghua",
+    "slug": "anichin",
+    "removed": [
+      "fansub"
+    ],
+    "author": "bubz727",
+    "commit": "b0ca0ce"
+  },
+  {
+    "date": "2026-12-28T08:43:29+07:00",
+    "action": "tags",
+    "category": "donghua",
+    "slug": "kopidong",
+    "removed": [
+      "fansub"
+    ],
+    "author": "bubz727",
+    "commit": "b0ca0ce"
+  },
+  {
+    "date": "2026-12-28T08:43:29+07:00",
+    "action": "tags",
+    "category": "komik",
+    "slug": "cgbum",
+    "added": [
+      "scans"
+    ],
+    "removed": [
+      "scraper"
+    ],
+    "author": "bubz727",
+    "commit": "b0ca0ce"
+  },
+  {
+    "date": "2026-12-28T08:43:29+07:00",
+    "action": "tags",
+    "category": "komik",
+    "slug": "shinigami",
+    "removed": [
+      "manhua"
+    ],
+    "author": "bubz727",
+    "commit": "b0ca0ce"
+  }
+]
