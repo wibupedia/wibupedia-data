@@ -18,3 +18,4 @@ comicaso
 hwago
 re-yume
 asmori
+kaguya
