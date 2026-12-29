@@ -1,5 +1,175 @@
 [
   {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "areakomik",
+    "rank": 2,
+    "domain": "areakomik.com",
+    "author": "bubz727",
+    "commit": "1857109"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "astralscans",
+    "rank": 3,
+    "domain": "astralscans.site",
+    "author": "bubz727",
+    "commit": "5c34977"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "crotpedia",
+    "rank": 4,
+    "domain": "crotpedia.net",
+    "author": "bubz727",
+    "commit": "9ab7dab"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "dojing",
+    "rank": 5,
+    "domain": "dojing.net",
+    "author": "bubz727",
+    "commit": "331b0d5"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "doujindesu",
+    "rank": 1,
+    "domain": "doujindesu.now",
+    "author": "bubz727",
+    "commit": "c23fdcc"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "doujinku",
+    "rank": 6,
+    "domain": "doujinku.link",
+    "author": "bubz727",
+    "commit": "830da66"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "dreamteams",
+    "rank": 7,
+    "domain": "dreamteams.ink",
+    "author": "bubz727",
+    "commit": "0fdb112"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "hentaicrot",
+    "rank": 8,
+    "domain": "hentaicrot.com",
+    "author": "bubz727",
+    "commit": "6ffd503"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "kanzenin",
+    "rank": 9,
+    "domain": "kanzenin.info",
+    "author": "bubz727",
+    "commit": "9266e9a"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "doujin",
+    "slug": "kumapoi",
+    "rank": 10,
+    "domain": "kumapoi.cc",
+    "author": "bubz727",
+    "commit": "e2dcabe"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "arlas",
+    "rank": 15,
+    "domain": "arlas.online",
+    "author": "bubz727",
+    "commit": "060724e"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "asmori",
+    "rank": 20,
+    "domain": "asmori.my.id",
+    "author": "bubz727",
+    "commit": "08f3928"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "bacami",
+    "rank": 16,
+    "domain": "bacami.site",
+    "author": "bubz727",
+    "commit": "e21c244"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "comicaso",
+    "rank": 17,
+    "domain": "comicaso.com",
+    "author": "bubz727",
+    "commit": "f5b6b46"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "hwago",
+    "rank": 18,
+    "domain": "01.hwago.com",
+    "author": "bubz727",
+    "commit": "783a66b"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "kaguya",
+    "rank": 21,
+    "domain": "02.kaguya.re",
+    "author": "bubz727",
+    "commit": "c65b05c"
+  },
+  {
+    "date": "2026-12-29T18:15:41+07:00",
+    "action": "add",
+    "category": "komik",
+    "slug": "re-yume",
+    "rank": 19,
+    "domain": "re-yume.my.id",
+    "author": "bubz727",
+    "commit": "e58b014"
+  },
+  {
     "date": "2026-12-28T08:43:29+07:00",
     "action": "tags",
     "category": "anime",
