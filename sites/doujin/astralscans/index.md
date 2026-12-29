@@ -14,7 +14,7 @@ tags: [manhwa, scans, no-ads]
 
 ## Cons
 - Library Sangat kecil (60+ Judul)
-- Wesbite lemot
+- Website lemot
 
 ## Notes
 Semua contentnya BL
